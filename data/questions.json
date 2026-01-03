@@ -1,0 +1,5822 @@
+{
+  "general": [
+    {
+      "id": "gen_1",
+      "question": "What color is the sky on a clear day?",
+      "type": "multiple",
+      "options": ["Green", "Blue", "Red", "Yellow"],
+      "answer": "Blue",
+      "explanation": "On a clear day, sunlight is scattered, making the sky appear blue.",
+      "hint": "Same color as the ocean.",
+      "level": 1
+    },
+    {
+      "id": "gen_2",
+      "question": "How many days are in a week?",
+      "type": "multiple",
+      "options": ["5", "6", "7", "8"],
+      "answer": "7",
+      "explanation": "There are seven days in a standard week.",
+      "hint": "Think of Monday to Sunday.",
+      "level": 1
+    },
+    {
+      "id": "gen_3",
+      "question": "First month of the year?",
+      "type": "text",
+      "answer": "January",
+      "explanation": "January is the first month in the Gregorian calendar.",
+      "hint": "Comes right after New Year.",
+      "level": 1
+    },
+    {
+      "id": "gen_4",
+      "question": "How many legs does a cat have?",
+      "type": "text",
+      "answer": "4",
+      "explanation": "Most cats have four legs.",
+      "hint": "Same as most dogs.",
+      "level": 1
+    },
+    {
+      "id": "gen_5",
+      "question": "Water freezes at 0 degrees Celsius.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Pure water freezes at 0°C under standard conditions.",
+      "hint": "Think of ice forming.",
+      "level": 1
+    },
+    {
+      "id": "gen_6",
+      "question": "The sun orbits the Earth.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Earth orbits the sun, not the other way around.",
+      "hint": "Heliocentric model.",
+      "level": 1
+    },
+
+    {
+      "id": "gen_7",
+      "question": "Which animal is known as man's best friend?",
+      "type": "multiple",
+      "options": ["Cat", "Dog", "Horse", "Rabbit"],
+      "answer": "Dog",
+      "explanation": "Dogs are commonly called man's best friend.",
+      "hint": "Often kept as a pet and barks.",
+      "level": 2
+    },
+    {
+      "id": "gen_8",
+      "question": "Which device do you use to call someone?",
+      "type": "multiple",
+      "options": ["Television", "Telephone", "Microwave", "Fridge"],
+      "answer": "Telephone",
+      "explanation": "A telephone is used for voice communication over distance.",
+      "hint": "Your mobile is one.",
+      "level": 2
+    },
+    {
+      "id": "gen_9",
+      "question": "Opposite of hot?",
+      "type": "text",
+      "answer": "Cold",
+      "explanation": "Cold is the antonym of hot.",
+      "hint": "You feel it in winter.",
+      "level": 2
+    },
+    {
+      "id": "gen_10",
+      "question": "What do bees make?",
+      "type": "text",
+      "answer": "Honey",
+      "explanation": "Bees produce honey from flower nectar.",
+      "hint": "Sweet and sticky.",
+      "level": 2
+    },
+    {
+      "id": "gen_11",
+      "question": "Humans need oxygen to live.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Humans require oxygen for cellular respiration.",
+      "hint": "We breathe it from the air.",
+      "level": 2
+    },
+    {
+      "id": "gen_12",
+      "question": "Fish can live without water.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Fish need water to breathe and survive.",
+      "hint": "They live in rivers and seas.",
+      "level": 2
+    },
+
+    {
+      "id": "gen_13",
+      "question": "Which planet do we live on?",
+      "type": "multiple",
+      "options": ["Mars", "Venus", "Earth", "Jupiter"],
+      "answer": "Earth",
+      "explanation": "Humans live on the planet Earth.",
+      "hint": "The only known planet with life.",
+      "level": 3
+    },
+    {
+      "id": "gen_14",
+      "question": "Which ocean is the largest?",
+      "type": "multiple",
+      "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
+      "answer": "Pacific",
+      "explanation": "The Pacific Ocean is the largest on Earth.",
+      "hint": "It lies between Asia and the Americas.",
+      "level": 3
+    },
+    {
+      "id": "gen_15",
+      "question": "Fastest land animal?",
+      "type": "text",
+      "answer": "Cheetah",
+      "explanation": "The cheetah is the fastest land animal.",
+      "hint": "A spotted big cat.",
+      "level": 3
+    },
+    {
+      "id": "gen_16",
+      "question": "Largest mammal on Earth?",
+      "type": "text",
+      "answer": "Blue whale",
+      "explanation": "The blue whale is the largest known animal.",
+      "hint": "A giant ocean animal.",
+      "level": 3
+    },
+    {
+      "id": "gen_17",
+      "question": "Lightning is a form of electricity.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Lightning is a giant electrical discharge in the atmosphere.",
+      "hint": "Happens during storms.",
+      "level": 3
+    },
+    {
+      "id": "gen_18",
+      "question": "The moon produces its own light.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The moon reflects sunlight; it does not emit its own light.",
+      "hint": "It shines by reflection.",
+      "level": 3
+    },
+
+    {
+      "id": "gen_19",
+      "question": "Which continent is Egypt in?",
+      "type": "multiple",
+      "options": ["Asia", "Africa", "Europe", "Australia"],
+      "answer": "Africa",
+      "explanation": "Egypt is located in the northeast corner of Africa.",
+      "hint": "Same continent as Nigeria.",
+      "level": 4
+    },
+    {
+      "id": "gen_20",
+      "question": "Which sport is played at Wimbledon?",
+      "type": "multiple",
+      "options": ["Football", "Tennis", "Cricket", "Rugby"],
+      "answer": "Tennis",
+      "explanation": "Wimbledon is a famous tennis tournament.",
+      "hint": "Played with rackets and a small ball.",
+      "level": 4
+    },
+    {
+      "id": "gen_21",
+      "question": "Tallest animal?",
+      "type": "text",
+      "answer": "Giraffe",
+      "explanation": "The giraffe is the tallest land animal.",
+      "hint": "It has a very long neck.",
+      "level": 4
+    },
+    {
+      "id": "gen_22",
+      "question": "Largest desert on Earth?",
+      "type": "text",
+      "answer": "Sahara",
+      "explanation": "The Sahara Desert is the largest hot desert in the world.",
+      "hint": "Covers much of North Africa.",
+      "level": 4
+    },
+    {
+      "id": "gen_23",
+      "question": "Plants make food using sunlight.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Plants use photosynthesis to make food from sunlight.",
+      "hint": "This process happens in leaves.",
+      "level": 4
+    },
+    {
+      "id": "gen_24",
+      "question": "All metals are magnetic.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Only some metals, like iron and nickel, are magnetic.",
+      "hint": "Think about copper and gold.",
+      "level": 4
+    },
+
+    {
+      "id": "gen_25",
+      "question": "Which country is famous for the Eiffel Tower?",
+      "type": "multiple",
+      "options": ["Italy", "France", "Spain", "Germany"],
+      "answer": "France",
+      "explanation": "The Eiffel Tower is a landmark in Paris, France.",
+      "hint": "Its capital is Paris.",
+      "level": 5
+    },
+    {
+      "id": "gen_26",
+      "question": "Which gas do plants absorb from the air?",
+      "type": "multiple",
+      "options": ["Oxygen", "Hydrogen", "Carbon dioxide", "Helium"],
+      "answer": "Carbon dioxide",
+      "explanation": "Plants absorb carbon dioxide for photosynthesis.",
+      "hint": "We exhale this gas.",
+      "level": 5
+    },
+    {
+      "id": "gen_27",
+      "question": "Square root of 9?",
+      "type": "text",
+      "answer": "3",
+      "explanation": "Three times three equals nine.",
+      "hint": "A single-digit number.",
+      "level": 5
+    },
+    {
+      "id": "gen_28",
+      "question": "Currency of Japan?",
+      "type": "text",
+      "answer": "Yen",
+      "explanation": "Japan's currency is the yen.",
+      "hint": "Symbol is ¥.",
+      "level": 5
+    },
+    {
+      "id": "gen_29",
+      "question": "Sound travels faster in water than in air.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Sound moves faster through water than through air.",
+      "hint": "Think of whales calling over distances.",
+      "level": 5
+    },
+    {
+      "id": "gen_30",
+      "question": "The human heart has two chambers.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The human heart has four chambers.",
+      "hint": "More than two.",
+      "level": 5
+    },
+
+    {
+      "id": "gen_31",
+      "question": "Which city is the capital of Australia?",
+      "type": "multiple",
+      "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+      "answer": "Canberra",
+      "explanation": "Canberra is the capital city of Australia.",
+      "hint": "Not Sydney or Melbourne.",
+      "level": 6
+    },
+    {
+      "id": "gen_32",
+      "question": "Which instrument has black and white keys?",
+      "type": "multiple",
+      "options": ["Guitar", "Piano", "Violin", "Drum"],
+      "answer": "Piano",
+      "explanation": "A standard piano has black and white keys.",
+      "hint": "Used for both classical and jazz music.",
+      "level": 6
+    },
+    {
+      "id": "gen_33",
+      "question": "Largest planet?",
+      "type": "text",
+      "answer": "Jupiter",
+      "explanation": "Jupiter is the largest planet in our solar system.",
+      "hint": "A gas giant.",
+      "level": 6
+    },
+    {
+      "id": "gen_34",
+      "question": "Chemical symbol for gold?",
+      "type": "text",
+      "answer": "Au",
+      "explanation": "The chemical symbol for gold is Au.",
+      "hint": "Two-letter symbol.",
+      "level": 6
+    },
+    {
+      "id": "gen_35",
+      "question": "Humans have 46 chromosomes in most cells.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Most human body cells contain 46 chromosomes.",
+      "hint": "It's more than 40.",
+      "level": 6
+    },
+    {
+      "id": "gen_36",
+      "question": "Lightning always strikes the same place only once.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Lightning can strike the same place multiple times.",
+      "hint": "Tall buildings get hit often.",
+      "level": 6
+    },
+
+    {
+      "id": "gen_37",
+      "question": "Which language has the most native speakers?",
+      "type": "multiple",
+      "options": ["English", "Spanish", "Mandarin", "Hindi"],
+      "answer": "Mandarin",
+      "explanation": "Mandarin Chinese has the most native speakers worldwide.",
+      "hint": "Spoken widely in China.",
+      "level": 7
+    },
+    {
+      "id": "gen_38",
+      "question": "Which organ pumps blood through the body?",
+      "type": "multiple",
+      "options": ["Lungs", "Heart", "Brain", "Liver"],
+      "answer": "Heart",
+      "explanation": "The heart pumps blood through the circulatory system.",
+      "hint": "Beats in your chest.",
+      "level": 7
+    },
+    {
+      "id": "gen_39",
+      "question": "Hardest natural substance?",
+      "type": "text",
+      "answer": "Diamond",
+      "explanation": "Diamond is the hardest known natural material.",
+      "hint": "Often used in jewelry.",
+      "level": 7
+    },
+    {
+      "id": "gen_40",
+      "question": "Closest star to Earth?",
+      "type": "text",
+      "answer": "Sun",
+      "explanation": "The sun is the closest star to Earth.",
+      "hint": "We see it every day.",
+      "level": 7
+    },
+    {
+      "id": "gen_41",
+      "question": "Bats are mammals.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Bats are flying mammals, not birds.",
+      "hint": "They nurse their young.",
+      "level": 7
+    },
+    {
+      "id": "gen_42",
+      "question": "Humans can breathe underwater without equipment.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Humans need special equipment like scuba gear to breathe underwater.",
+      "hint": "We do not have gills.",
+      "level": 7
+    },
+
+    {
+      "id": "gen_43",
+      "question": "Which continent is Brazil in?",
+      "type": "multiple",
+      "options": ["Asia", "Europe", "South America", "Africa"],
+      "answer": "South America",
+      "explanation": "Brazil is the largest country in South America.",
+      "hint": "Same continent as Argentina.",
+      "level": 8
+    },
+    {
+      "id": "gen_44",
+      "question": "Which metal is liquid at room temperature?",
+      "type": "multiple",
+      "options": ["Iron", "Copper", "Mercury", "Aluminum"],
+      "answer": "Mercury",
+      "explanation": "Mercury is a metal that is liquid at room temperature.",
+      "hint": "Used in old thermometers.",
+      "level": 8
+    },
+    {
+      "id": "gen_45",
+      "question": "Largest internal organ?",
+      "type": "text",
+      "answer": "Liver",
+      "explanation": "The liver is the largest internal organ in the human body.",
+      "hint": "Helps process toxins.",
+      "level": 8
+    },
+    {
+      "id": "gen_46",
+      "question": "Which gas makes up most of Earth's air?",
+      "type": "text",
+      "answer": "Nitrogen",
+      "explanation": "Nitrogen makes up about 78% of Earth's atmosphere.",
+      "hint": "Starts with the letter N.",
+      "level": 8
+    },
+    {
+      "id": "gen_47",
+      "question": "The Pacific Ring of Fire has many volcanoes.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Ring of Fire is known for frequent earthquakes and volcanoes.",
+      "hint": "Surrounds the Pacific Ocean.",
+      "level": 8
+    },
+    {
+      "id": "gen_48",
+      "question": "All deserts are hot.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Some deserts, like Antarctica, are very cold.",
+      "hint": "Think of polar regions.",
+      "level": 8
+    },
+
+    {
+      "id": "gen_49",
+      "question": "Which country invented pizza in its modern form?",
+      "type": "multiple",
+      "options": ["France", "Italy", "USA", "Greece"],
+      "answer": "Italy",
+      "explanation": "Modern pizza was developed in Italy, especially Naples.",
+      "hint": "Same country as Rome.",
+      "level": 9
+    },
+    {
+      "id": "gen_50",
+      "question": "Which river runs through Egypt?",
+      "type": "multiple",
+      "options": ["Nile", "Amazon", "Danube", "Yangtze"],
+      "answer": "Nile",
+      "explanation": "The Nile River flows through Egypt.",
+      "hint": "One of the world's longest rivers.",
+      "level": 9
+    },
+    {
+      "id": "gen_51",
+      "question": "Smallest prime number?",
+      "type": "text",
+      "answer": "2",
+      "explanation": "Two is the smallest and only even prime number.",
+      "hint": "It is even.",
+      "level": 9
+    },
+    {
+      "id": "gen_52",
+      "question": "Hottest planet in the solar system?",
+      "type": "text",
+      "answer": "Venus",
+      "explanation": "Venus has a thick atmosphere that traps heat, making it very hot.",
+      "hint": "Second planet from the sun.",
+      "level": 9
+    },
+    {
+      "id": "gen_53",
+      "question": "Rainforests are typically found near the equator.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Tropical rainforests usually grow in warm, wet regions near the equator.",
+      "hint": "Think of the Amazon.",
+      "level": 9
+    },
+    {
+      "id": "gen_54",
+      "question": "A lunar eclipse happens when the moon passes between Earth and the sun.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "A lunar eclipse occurs when Earth passes between the sun and the moon.",
+      "hint": "The Earth must be in the middle.",
+      "level": 9
+    },
+
+    {
+      "id": "gen_55",
+      "question": "Which instrument is known as the 'king of instruments'?",
+      "type": "multiple",
+      "options": ["Violin", "Organ", "Piano", "Trumpet"],
+      "answer": "Organ",
+      "explanation": "The pipe organ is often called the king of instruments.",
+      "hint": "Common in large churches.",
+      "level": 10
+    },
+    {
+      "id": "gen_56",
+      "question": "Which continent has the most countries?",
+      "type": "multiple",
+      "options": ["Asia", "Europe", "Africa", "South America"],
+      "answer": "Africa",
+      "explanation": "Africa has more countries than any other continent.",
+      "hint": "Contains over 50 nations.",
+      "level": 10
+    },
+    {
+      "id": "gen_57",
+      "question": "Heaviest naturally occurring element?",
+      "type": "text",
+      "answer": "Uranium",
+      "explanation": "Uranium is one of the heaviest naturally occurring elements.",
+      "hint": "Used as nuclear fuel.",
+      "level": 10
+    },
+    {
+      "id": "gen_58",
+      "question": "Main gas in the sun?",
+      "type": "text",
+      "answer": "Hydrogen",
+      "explanation": "The sun is mostly made of hydrogen.",
+      "hint": "It fuses into helium.",
+      "level": 10
+    },
+    {
+      "id": "gen_59",
+      "question": "A leap year has 366 days.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Leap years include one extra day in February, making 366 days.",
+      "hint": "Happens every few years.",
+      "level": 10
+    },
+    {
+      "id": "gen_60",
+      "question": "Sound can travel in a vacuum.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Sound needs a medium like air or water to travel.",
+      "hint": "Space is silent.",
+      "level": 10
+    },
+
+    {
+      "id": "gen_61",
+      "question": "Which art style is Pablo Picasso linked to?",
+      "type": "multiple",
+      "options": ["Cubism", "Baroque", "Impressionism", "Realism"],
+      "answer": "Cubism",
+      "explanation": "Picasso was a pioneer of Cubism.",
+      "hint": "Uses geometric shapes.",
+      "level": 11
+    },
+    {
+      "id": "gen_62",
+      "question": "Which organ is mainly responsible for filtering blood?",
+      "type": "multiple",
+      "options": ["Heart", "Kidneys", "Lungs", "Stomach"],
+      "answer": "Kidneys",
+      "explanation": "The kidneys filter waste from the blood.",
+      "hint": "You have two of them.",
+      "level": 11
+    },
+    {
+      "id": "gen_63",
+      "question": "Study of earthquakes?",
+      "type": "text",
+      "answer": "Seismology",
+      "explanation": "Seismology is the scientific study of earthquakes.",
+      "hint": "Starts with 'Seis'.",
+      "level": 11
+    },
+    {
+      "id": "gen_64",
+      "question": "Blood type known as the universal donor?",
+      "type": "text",
+      "answer": "O negative",
+      "explanation": "Type O negative blood is often called the universal donor.",
+      "hint": "Letter O and a minus sign.",
+      "level": 11
+    },
+    {
+      "id": "gen_65",
+      "question": "The equator divides Earth into two halves.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The equator separates the Northern and Southern Hemispheres.",
+      "hint": "A line around the middle.",
+      "level": 11
+    },
+    {
+      "id": "gen_66",
+      "question": "All bacteria are harmful to humans.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Many bacteria are harmless or even helpful.",
+      "hint": "Think of gut microbes.",
+      "level": 11
+    },
+
+    {
+      "id": "gen_67",
+      "question": "Which city is known as the Big Apple?",
+      "type": "multiple",
+      "options": ["London", "New York", "Chicago", "Los Angeles"],
+      "answer": "New York",
+      "explanation": "New York City is nicknamed the Big Apple.",
+      "hint": "Famous for Times Square.",
+      "level": 12
+    },
+    {
+      "id": "gen_68",
+      "question": "Which scientist proposed the theory of relativity?",
+      "type": "multiple",
+      "options": ["Newton", "Einstein", "Galileo", "Tesla"],
+      "answer": "Einstein",
+      "explanation": "Albert Einstein developed the theory of relativity.",
+      "hint": "His first name is Albert.",
+      "level": 12
+    },
+    {
+      "id": "gen_69",
+      "question": "Study of fossils?",
+      "type": "text",
+      "answer": "Paleontology",
+      "explanation": "Paleontology is the study of fossils and ancient life.",
+      "hint": "Starts with 'Paleo'.",
+      "level": 12
+    },
+    {
+      "id": "gen_70",
+      "question": "Capital of South Korea?",
+      "type": "text",
+      "answer": "Seoul",
+      "explanation": "Seoul is the capital city of South Korea.",
+      "hint": "Its name sounds like 'soul'.",
+      "level": 12
+    },
+    {
+      "id": "gen_71",
+      "question": "The ozone layer helps block harmful UV rays.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The ozone layer absorbs much of the sun's ultraviolet radiation.",
+      "hint": "Protects our skin.",
+      "level": 12
+    },
+    {
+      "id": "gen_72",
+      "question": "All snakes are venomous.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Many snake species are non-venomous.",
+      "hint": "Not every snake is dangerous.",
+      "level": 12
+    },
+
+    {
+      "id": "gen_73",
+      "question": "Which ocean lies between Africa and Australia?",
+      "type": "multiple",
+      "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
+      "answer": "Indian",
+      "explanation": "The Indian Ocean lies between Africa, Asia, and Australia.",
+      "hint": "Named after a large country.",
+      "level": 13
+    },
+    {
+      "id": "gen_74",
+      "question": "Which gas do humans mainly exhale?",
+      "type": "multiple",
+      "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Helium"],
+      "answer": "Carbon dioxide",
+      "explanation": "Humans exhale air richer in carbon dioxide.",
+      "hint": "Plants absorb it.",
+      "level": 13
+    },
+    {
+      "id": "gen_75",
+      "question": "Young one of a frog?",
+      "type": "text",
+      "answer": "Tadpole",
+      "explanation": "A young frog in its larval stage is a tadpole.",
+      "hint": "It has a tail and lives in water.",
+      "level": 13
+    },
+    {
+      "id": "gen_76",
+      "question": "Process of liquid water becoming gas?",
+      "type": "text",
+      "answer": "Evaporation",
+      "explanation": "Evaporation is when liquid water turns into vapor.",
+      "hint": "Happens when puddles dry.",
+      "level": 13
+    },
+    {
+      "id": "gen_77",
+      "question": "Earth rotates from west to east.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Earth spins west to east, making the sun appear to rise in the east.",
+      "hint": "Think about sunrise direction.",
+      "level": 13
+    },
+    {
+      "id": "gen_78",
+      "question": "A light-year measures time, not distance.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "A light-year measures distance that light travels in a year.",
+      "hint": "It is a unit of length.",
+      "level": 13
+    },
+
+    {
+      "id": "gen_79",
+      "question": "Which country is home to the Amazon rainforest?",
+      "type": "multiple",
+      "options": ["Brazil", "Mexico", "India", "Congo"],
+      "answer": "Brazil",
+      "explanation": "Much of the Amazon rainforest lies in Brazil.",
+      "hint": "Largest country in South America.",
+      "level": 14
+    },
+    {
+      "id": "gen_80",
+      "question": "Which organ controls balance and coordination?",
+      "type": "multiple",
+      "options": ["Heart", "Lungs", "Cerebellum", "Stomach"],
+      "answer": "Cerebellum",
+      "explanation": "The cerebellum helps control coordination and balance.",
+      "hint": "Part of the brain.",
+      "level": 14
+    },
+    {
+      "id": "gen_81",
+      "question": "Person who studies stars and planets?",
+      "type": "text",
+      "answer": "Astronomer",
+      "explanation": "An astronomer studies celestial objects.",
+      "hint": "Not to be confused with astrologer.",
+      "level": 14
+    },
+    {
+      "id": "gen_82",
+      "question": "Chemical symbol for sodium?",
+      "type": "text",
+      "answer": "Na",
+      "explanation": "The symbol for sodium is Na.",
+      "hint": "Two-letter symbol.",
+      "level": 14
+    },
+    {
+      "id": "gen_83",
+      "question": "The Richter scale measures earthquake strength.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Richter scale is a logarithmic scale of earthquake magnitude.",
+      "hint": "Used in seismology.",
+      "level": 14
+    },
+    {
+      "id": "gen_84",
+      "question": "Humans have three lungs.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Humans normally have two lungs.",
+      "hint": "One on each side of the chest.",
+      "level": 14
+    },
+
+    {
+      "id": "gen_85",
+      "question": "Which continent is the Sahara Desert on?",
+      "type": "multiple",
+      "options": ["Asia", "Africa", "Europe", "South America"],
+      "answer": "Africa",
+      "explanation": "The Sahara Desert covers much of North Africa.",
+      "hint": "Same continent as Egypt.",
+      "level": 15
+    },
+    {
+      "id": "gen_86",
+      "question": "Which scientist discovered gravity by observing a falling apple?",
+      "type": "multiple",
+      "options": ["Einstein", "Newton", "Galileo", "Kepler"],
+      "answer": "Newton",
+      "explanation": "Isaac Newton is famously linked to the falling apple story.",
+      "hint": "His surname is Newton.",
+      "level": 15
+    },
+    {
+      "id": "gen_87",
+      "question": "Main gas in Earth's atmosphere?",
+      "type": "text",
+      "answer": "Nitrogen",
+      "explanation": "Nitrogen is the primary component of Earth's air.",
+      "hint": "About 78 percent.",
+      "level": 15
+    },
+    {
+      "id": "gen_88",
+      "question": "Process by which plants lose water through leaves?",
+      "type": "text",
+      "answer": "Transpiration",
+      "explanation": "Transpiration is the loss of water vapor from plant leaves.",
+      "hint": "Starts with 'Trans'.",
+      "level": 15
+    },
+    {
+      "id": "gen_89",
+      "question": "The speed of light is faster than the speed of sound.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Light travels much faster than sound.",
+      "hint": "You see lightning before you hear thunder.",
+      "level": 15
+    },
+    {
+      "id": "gen_90",
+      "question": "Metals generally expand when heated.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Most metals expand when their temperature rises.",
+      "hint": "Rail tracks need gaps.",
+      "level": 15
+    },
+
+    {
+      "id": "gen_91",
+      "question": "Which is the smallest continent by land area?",
+      "type": "multiple",
+      "options": ["Europe", "Australia", "Antarctica", "South America"],
+      "answer": "Australia",
+      "explanation": "Australia is considered the smallest continent.",
+      "hint": "Also a large island nation.",
+      "level": 16
+    },
+    {
+      "id": "gen_92",
+      "question": "Which unit is used to measure electric current?",
+      "type": "multiple",
+      "options": ["Volt", "Watt", "Ampere", "Ohm"],
+      "answer": "Ampere",
+      "explanation": "Electric current is measured in amperes.",
+      "hint": "Often shortened to 'amp'.",
+      "level": 16
+    },
+    {
+      "id": "gen_93",
+      "question": "Change of solid ice directly into gas?",
+      "type": "text",
+      "answer": "Sublimation",
+      "explanation": "Sublimation is when a solid turns directly into gas.",
+      "hint": "Happens with dry ice.",
+      "level": 16
+    },
+    {
+      "id": "gen_94",
+      "question": "Point on Earth directly above an earthquake focus?",
+      "type": "text",
+      "answer": "Epicenter",
+      "explanation": "The epicenter is the point on Earth's surface above the focus.",
+      "hint": "Starts with 'Epi'.",
+      "level": 16
+    },
+    {
+      "id": "gen_95",
+      "question": "Earth's core is mainly made of iron and nickel.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The inner core is rich in iron and nickel.",
+      "hint": "Two common metals.",
+      "level": 16
+    },
+    {
+      "id": "gen_96",
+      "question": "DNA stands for Dynamic Nucleic Acid.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "DNA stands for Deoxyribonucleic Acid.",
+      "hint": "The D is for Deoxy.",
+      "level": 16
+    },
+
+    {
+      "id": "gen_97",
+      "question": "Which ocean current warms Western Europe?",
+      "type": "multiple",
+      "options": ["Gulf Stream", "Humboldt", "Canary", "Benguela"],
+      "answer": "Gulf Stream",
+      "explanation": "The Gulf Stream carries warm water toward Western Europe.",
+      "hint": "Begins in the Gulf of Mexico.",
+      "level": 17
+    },
+    {
+      "id": "gen_98",
+      "question": "Which law explains that for every action there is an equal and opposite reaction?",
+      "type": "multiple",
+      "options": ["Newton's first", "Newton's second", "Newton's third", "Kepler's"],
+      "answer": "Newton's third",
+      "explanation": "Newton's third law relates action and reaction forces.",
+      "hint": "It is the third of his motion laws.",
+      "level": 17
+    },
+    {
+      "id": "gen_99",
+      "question": "Change of sound frequency due to motion?",
+      "type": "text",
+      "answer": "Doppler",
+      "explanation": "The Doppler effect is the change in frequency from motion.",
+      "hint": "Named after a scientist.",
+      "level": 17
+    },
+    {
+      "id": "gen_100",
+      "question": "Study of weather and climate?",
+      "type": "text",
+      "answer": "Meteorology",
+      "explanation": "Meteorology is the science of weather and climate.",
+      "hint": "Used in weather forecasts.",
+      "level": 17
+    },
+    {
+      "id": "gen_101",
+      "question": "Greenhouse gases trap heat in Earth's atmosphere.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Greenhouse gases absorb and emit infrared radiation.",
+      "hint": "CO2 is one example.",
+      "level": 17
+    },
+    {
+      "id": "gen_102",
+      "question": "All stars have the same temperature.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Stars vary widely in temperature and color.",
+      "hint": "Blue stars are hotter than red ones.",
+      "level": 17
+    }
+  ],
+  "history": [
+    {
+      "id": "hist_1",
+      "question": "In which year did World War I begin?",
+      "type": "multiple",
+      "options": ["1912", "1914", "1916", "1918"],
+      "answer": "1914",
+      "explanation": "World War I started in July 1914 after the assassination of Archduke Franz Ferdinand.",
+      "hint": "It started the same year as the assassination of Archduke Franz Ferdinand.",
+      "level": 1
+    },
+    {
+      "id": "hist_2",
+      "question": "Who was the first President of the United States?",
+      "type": "multiple",
+      "options": ["Thomas Jefferson", "George Washington", "Abraham Lincoln", "John Adams"],
+      "answer": "George Washington",
+      "explanation": "George Washington served as the first U.S. President from 1789 to 1797.",
+      "hint": "He is often called the 'Father of His Country'.",
+      "level": 1
+    },
+    {
+      "id": "hist_3",
+      "question": "Capital of ancient Egypt?",
+      "type": "text",
+      "answer": "Memphis",
+      "explanation": "Memphis was an early capital of ancient Egypt during the Old Kingdom.",
+      "hint": "Shares its name with a U.S. city in Tennessee.",
+      "level": 1
+    },
+    {
+      "id": "hist_4",
+      "question": "Who discovered penicillin?",
+      "type": "text",
+      "answer": "Fleming",
+      "explanation": "Alexander Fleming discovered penicillin in 1928.",
+      "hint": "His first name is Alexander.",
+      "level": 1
+    },
+    {
+      "id": "hist_5",
+      "question": "The Roman Empire came before the Middle Ages.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Western Roman Empire fell in 476 CE, marking the start of the early Middle Ages.",
+      "hint": "Think chronology: Romans, then the medieval period.",
+      "level": 1
+    },
+    {
+      "id": "hist_6",
+      "question": "The Cold War was an open, large-scale military conflict.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Cold War was characterized by political tension and proxy wars, not direct large-scale fighting between the superpowers.",
+      "hint": "It was more about tension than open battle.",
+      "level": 1
+    },
+
+    {
+      "id": "hist_7",
+      "question": "Which empire built the Great Wall of China?",
+      "type": "multiple",
+      "options": ["Ming", "Qin", "Han", "Tang"],
+      "answer": "Qin",
+      "explanation": "The first emperor Qin Shi Huang began construction of what became the Great Wall.",
+      "hint": "It was started under China's first emperor.",
+      "level": 2
+    },
+    {
+      "id": "hist_8",
+      "question": "Who led the nonviolent independence movement in India?",
+      "type": "multiple",
+      "options": ["Jawaharlal Nehru", "Subhas Bose", "Mahatma Gandhi", "Indira Gandhi"],
+      "answer": "Mahatma Gandhi",
+      "explanation": "Mahatma Gandhi pioneered nonviolent resistance against British rule in India.",
+      "hint": "He is known as the 'Mahatma'.",
+      "level": 2
+    },
+    {
+      "id": "hist_9",
+      "question": "Which city was divided by a wall until 1989?",
+      "type": "text",
+      "answer": "Berlin",
+      "explanation": "Berlin was divided into East and West by the Berlin Wall from 1961 to 1989.",
+      "hint": "Capital of Germany.",
+      "level": 2
+    },
+    {
+      "id": "hist_10",
+      "question": "Who wrote the 'I Have a Dream' speech?",
+      "type": "text",
+      "answer": "MLK",
+      "explanation": "Martin Luther King Jr. delivered the 'I Have a Dream' speech in 1963.",
+      "hint": "Initials are M.L.K.",
+      "level": 2
+    },
+    {
+      "id": "hist_11",
+      "question": "The Renaissance began in Italy.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Renaissance began in Italian cities like Florence in the 14th century.",
+      "hint": "Think of Florence and Leonardo da Vinci.",
+      "level": 2
+    },
+    {
+      "id": "hist_12",
+      "question": "The Black Death was a 20th-century pandemic.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Black Death struck Europe in the 14th century, not the 20th.",
+      "hint": "It happened in medieval Europe.",
+      "level": 2
+    },
+
+    {
+      "id": "hist_13",
+      "question": "Which empire used legions as its main military units?",
+      "type": "multiple",
+      "options": ["Persian", "Roman", "Ottoman", "Mongol"],
+      "answer": "Roman",
+      "explanation": "The Roman Empire organized its army into legions.",
+      "hint": "They built roads all across Europe.",
+      "level": 3
+    },
+    {
+      "id": "hist_14",
+      "question": "Who was known as the 'Sun King' of France?",
+      "type": "multiple",
+      "options": ["Louis XIV", "Louis XVI", "Napoleon", "Francis I"],
+      "answer": "Louis XIV",
+      "explanation": "Louis XIV, the 'Sun King', ruled France for 72 years.",
+      "hint": "He was Louis the Fourteenth.",
+      "level": 3
+    },
+    {
+      "id": "hist_15",
+      "question": "Who painted the Mona Lisa?",
+      "type": "text",
+      "answer": "Da Vinci",
+      "explanation": "Leonardo da Vinci painted the Mona Lisa in the early 16th century.",
+      "hint": "His first name is Leonardo.",
+      "level": 3
+    },
+    {
+      "id": "hist_16",
+      "question": "Empire ruled by Genghis Khan?",
+      "type": "text",
+      "answer": "Mongol",
+      "explanation": "Genghis Khan founded and ruled the Mongol Empire.",
+      "hint": "It was a steppe empire from Mongolia.",
+      "level": 3
+    },
+    {
+      "id": "hist_17",
+      "question": "The printing press helped spread the Reformation.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The printing press allowed rapid spread of Reformation ideas.",
+      "hint": "Think about how books spread ideas.",
+      "level": 3
+    },
+    {
+      "id": "hist_18",
+      "question": "The Aztec capital was called Cuzco.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Aztec capital was Tenochtitlan; Cuzco was Inca.",
+      "hint": "Cuzco belonged to a different American empire.",
+      "level": 3
+    },
+
+    {
+      "id": "hist_19",
+      "question": "Which war was sparked by the 1939 invasion of Poland?",
+      "type": "multiple",
+      "options": ["World War I", "World War II", "Korean War", "Vietnam War"],
+      "answer": "World War II",
+      "explanation": "Germany's invasion of Poland in 1939 led Britain and France to declare war, starting World War II.",
+      "hint": "It lasted from 1939 to 1945.",
+      "level": 4
+    },
+    {
+      "id": "hist_20",
+      "question": "Which explorer first circumnavigated the globe (his crew finished)?",
+      "type": "multiple",
+      "options": ["Columbus", "Magellan", "Cook", "Vasco da Gama"],
+      "answer": "Magellan",
+      "explanation": "Ferdinand Magellan led the first circumnavigation; he died en route but his crew completed it.",
+      "hint": "His first name was Ferdinand.",
+      "level": 4
+    },
+    {
+      "id": "hist_21",
+      "question": "Capital of the Inca Empire?",
+      "type": "text",
+      "answer": "Cuzco",
+      "explanation": "Cuzco served as the capital of the Inca Empire.",
+      "hint": "City in modern Peru.",
+      "level": 4
+    },
+    {
+      "id": "hist_22",
+      "question": "Who was British PM in World War II?",
+      "type": "text",
+      "answer": "Churchill",
+      "explanation": "Winston Churchill was the British Prime Minister for most of World War II.",
+      "hint": "His last name starts with C.",
+      "level": 4
+    },
+    {
+      "id": "hist_23",
+      "question": "The League of Nations was created after World War II.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The League of Nations was formed after World War I; the UN followed World War II.",
+      "hint": "Think of the organization created after WWI.",
+      "level": 4
+    },
+    {
+      "id": "hist_24",
+      "question": "The Great Fire of London happened in 1666.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Great Fire of London took place in September 1666.",
+      "hint": "Three sixes in the year.",
+      "level": 4
+    },
+
+    {
+      "id": "hist_25",
+      "question": "Which empire used samurai as a warrior class?",
+      "type": "multiple",
+      "options": ["Chinese", "Japanese", "Mughal", "Russian"],
+      "answer": "Japanese",
+      "explanation": "Samurai were the warrior nobility of feudal Japan.",
+      "hint": "Think of shoguns and katanas.",
+      "level": 5
+    },
+    {
+      "id": "hist_26",
+      "question": "Who was known as the 'Iron Lady'?",
+      "type": "multiple",
+      "options": ["Angela Merkel", "Indira Gandhi", "Margaret Thatcher", "Golda Meir"],
+      "answer": "Margaret Thatcher",
+      "explanation": "Margaret Thatcher, former UK Prime Minister, was nicknamed the 'Iron Lady'.",
+      "hint": "British PM in the 1980s.",
+      "level": 5
+    },
+    {
+      "id": "hist_27",
+      "question": "Who wrote 'The Communist Manifesto'?",
+      "type": "text",
+      "answer": "Karl Marx",
+      "explanation": "Karl Marx co-wrote 'The Communist Manifesto' with Friedrich Engels.",
+      "hint": "His surname is Marx.",
+      "level": 5
+    },
+    {
+      "id": "hist_28",
+      "question": "Leader of the Bolshevik Revolution?",
+      "type": "text",
+      "answer": "Lenin",
+      "explanation": "Vladimir Lenin led the Bolshevik Revolution in Russia in 1917.",
+      "hint": "His surname is Lenin.",
+      "level": 5
+    },
+    {
+      "id": "hist_29",
+      "question": "The Ottoman Empire ended after World War I.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Ottoman Empire was dissolved after its defeat in World War I.",
+      "hint": "Think of the early 20th century.",
+      "level": 5
+    },
+    {
+      "id": "hist_30",
+      "question": "The Mayan writing system was alphabetic.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Mayan writing was logographic and syllabic, not a simple alphabet.",
+      "hint": "It used symbols, not just letters.",
+      "level": 5
+    },
+
+    {
+      "id": "hist_31",
+      "question": "Which empire was ruled from Constantinople?",
+      "type": "multiple",
+      "options": ["Byzantine", "Mongol", "Mughal", "British"],
+      "answer": "Byzantine",
+      "explanation": "The Byzantine Empire was ruled from Constantinople.",
+      "hint": "It was the eastern half of the Roman Empire.",
+      "level": 6
+    },
+    {
+      "id": "hist_32",
+      "question": "Who led the French during much of the Napoleonic Wars?",
+      "type": "multiple",
+      "options": ["Louis XVI", "Napoleon Bonaparte", "Charles de Gaulle", "Robespierre"],
+      "answer": "Napoleon Bonaparte",
+      "explanation": "Napoleon Bonaparte rose to power and led France through the Napoleonic Wars.",
+      "hint": "He crowned himself emperor.",
+      "level": 6
+    },
+    {
+      "id": "hist_33",
+      "question": "First permanent English colony in America?",
+      "type": "text",
+      "answer": "Jamestown",
+      "explanation": "Jamestown, founded in 1607, was the first permanent English colony in North America.",
+      "hint": "Named after an English king.",
+      "level": 6
+    },
+    {
+      "id": "hist_34",
+      "question": "Who led the Chinese Communist Party to victory in 1949?",
+      "type": "text",
+      "answer": "Mao",
+      "explanation": "Mao Zedong led the Communist Party to victory, founding the People's Republic of China in 1949.",
+      "hint": "His surname is Mao.",
+      "level": 6
+    },
+    {
+      "id": "hist_35",
+      "question": "The Marshall Plan helped rebuild Europe after World War II.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Marshall Plan provided American aid to help rebuild Western European economies after WWII.",
+      "hint": "It was a U.S. economic aid program.",
+      "level": 6
+    },
+    {
+      "id": "hist_36",
+      "question": "Sparta was known for its philosophy more than its army.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Sparta was famous for its militaristic society, not philosophy.",
+      "hint": "Think of Athens for philosophy instead.",
+      "level": 6
+    },
+
+    {
+      "id": "hist_37",
+      "question": "Which empire built Machu Picchu?",
+      "type": "multiple",
+      "options": ["Aztec", "Inca", "Maya", "Olmec"],
+      "answer": "Inca",
+      "explanation": "Machu Picchu was built by the Inca civilization in Peru.",
+      "hint": "It was in the Andes.",
+      "level": 7
+    },
+    {
+      "id": "hist_38",
+      "question": "Which treaty ended World War I?",
+      "type": "multiple",
+      "options": ["Versailles", "Vienna", "Paris", "Tordesillas"],
+      "answer": "Versailles",
+      "explanation": "The Treaty of Versailles formally ended World War I in 1919.",
+      "hint": "It was signed in a French palace.",
+      "level": 7
+    },
+    {
+      "id": "hist_39",
+      "question": "Who was the first Roman emperor?",
+      "type": "text",
+      "answer": "Augustus",
+      "explanation": "Octavian took the title Augustus and became the first Roman emperor.",
+      "hint": "His name starts with A.",
+      "level": 7
+    },
+    {
+      "id": "hist_40",
+      "question": "Who was queen of England during the Spanish Armada?",
+      "type": "text",
+      "answer": "Elizabeth I",
+      "explanation": "Queen Elizabeth I ruled England during the Spanish Armada in 1588.",
+      "hint": "Daughter of Henry VIII.",
+      "level": 7
+    },
+    {
+      "id": "hist_41",
+      "question": "The Hanseatic League was a medieval trade network.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Hanseatic League was a commercial alliance of merchant guilds and cities.",
+      "hint": "It linked many North Sea and Baltic ports.",
+      "level": 7
+    },
+    {
+      "id": "hist_42",
+      "question": "The Great Schism of 1054 split Islam into two branches.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Great Schism split Christianity between Eastern Orthodox and Roman Catholic.",
+      "hint": "It was about churches in Rome and Constantinople.",
+      "level": 7
+    },
+
+    {
+      "id": "hist_43",
+      "question": "Which empire was ruled by Suleiman the Magnificent?",
+      "type": "multiple",
+      "options": ["Ottoman", "Mughal", "Persian", "Russian"],
+      "answer": "Ottoman",
+      "explanation": "Suleiman the Magnificent was a famous sultan of the Ottoman Empire.",
+      "hint": "Its capital later was Istanbul.",
+      "level": 8
+    },
+    {
+      "id": "hist_44",
+      "question": "Which revolution began in 1789?",
+      "type": "multiple",
+      "options": ["American", "French", "Russian", "Chinese"],
+      "answer": "French",
+      "explanation": "The French Revolution began in 1789, toppling the monarchy.",
+      "hint": "It led to the storming of the Bastille.",
+      "level": 8
+    },
+    {
+      "id": "hist_45",
+      "question": "Who founded the Mongol Empire?",
+      "type": "text",
+      "answer": "Genghis Khan",
+      "explanation": "Genghis Khan united Mongol tribes and founded the Mongol Empire.",
+      "hint": "His title means 'universal ruler'.",
+      "level": 8
+    },
+    {
+      "id": "hist_46",
+      "question": "Who was assassinated to spark World War I?",
+      "type": "text",
+      "answer": "Ferdinand",
+      "explanation": "Archduke Franz Ferdinand of Austria was assassinated in Sarajevo in 1914.",
+      "hint": "His first name was Franz.",
+      "level": 8
+    },
+    {
+      "id": "hist_47",
+      "question": "The Zulu Kingdom was based in southern Africa.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Zulu Kingdom was a powerful state in southern Africa.",
+      "hint": "It is associated with modern South Africa.",
+      "level": 8
+    },
+    {
+      "id": "hist_48",
+      "question": "The Magna Carta was signed in 1789.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Magna Carta was signed in 1215, not 1789.",
+      "hint": "It predates the French Revolution by many centuries.",
+      "level": 8
+    },
+
+    {
+      "id": "hist_49",
+      "question": "Which city hosted the 1917 revolution that led to Soviet rule?",
+      "type": "multiple",
+      "options": ["Moscow", "Petrograd", "Kiev", "Minsk"],
+      "answer": "Petrograd",
+      "explanation": "The Bolshevik Revolution took place in Petrograd (now Saint Petersburg).",
+      "hint": "It was formerly called Saint Petersburg.",
+      "level": 9
+    },
+    {
+      "id": "hist_50",
+      "question": "Which empire was ruled by Akbar the Great?",
+      "type": "multiple",
+      "options": ["Ottoman", "Mughal", "Safavid", "Mali"],
+      "answer": "Mughal",
+      "explanation": "Akbar the Great was a prominent emperor of the Mughal Empire in India.",
+      "hint": "It was a Muslim empire in India.",
+      "level": 9
+    },
+    {
+      "id": "hist_51",
+      "question": "Author of 'The Prince'?",
+      "type": "text",
+      "answer": "Machiavelli",
+      "explanation": "Niccolò Machiavelli wrote 'The Prince' in the early 16th century.",
+      "hint": "His name starts with M and has many letters.",
+      "level": 9
+    },
+    {
+      "id": "hist_52",
+      "question": "Who was the last Tsar of Russia?",
+      "type": "text",
+      "answer": "Nicholas II",
+      "explanation": "Nicholas II was the last emperor of Russia, overthrown in 1917.",
+      "hint": "His name was Nicholas.",
+      "level": 9
+    },
+    {
+      "id": "hist_53",
+      "question": "The Berlin Airlift was a response to a Soviet blockade.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Western Allies organized the Berlin Airlift to bypass a Soviet blockade of West Berlin.",
+      "hint": "Planes supplied a city cut off by land.",
+      "level": 9
+    },
+    {
+      "id": "hist_54",
+      "question": "The 'Scramble for Africa' took place in the 15th century.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The 'Scramble for Africa' occurred mainly in the late 19th century.",
+      "hint": "Think of the late 1800s.",
+      "level": 9
+    },
+
+    {
+      "id": "hist_55",
+      "question": "Which empire controlled much of West Africa under Mansa Musa?",
+      "type": "multiple",
+      "options": ["Songhai", "Mali", "Ghana", "Benin"],
+      "answer": "Mali",
+      "explanation": "Mansa Musa was a famous ruler of the Mali Empire.",
+      "hint": "He made a legendary pilgrimage to Mecca.",
+      "level": 10
+    },
+    {
+      "id": "hist_56",
+      "question": "Which conference in 1945 shaped the postwar world order?",
+      "type": "multiple",
+      "options": ["Yalta", "Paris", "Vienna", "Potsdam"],
+      "answer": "Yalta",
+      "explanation": "The Yalta Conference involved Roosevelt, Churchill, and Stalin planning postwar Europe.",
+      "hint": "It was held in Crimea.",
+      "level": 10
+    },
+    {
+      "id": "hist_57",
+      "question": "Who led the Cuban Revolution?",
+      "type": "text",
+      "answer": "Castro",
+      "explanation": "Fidel Castro led the Cuban Revolution and ruled Cuba for decades.",
+      "hint": "His first name is Fidel.",
+      "level": 10
+    },
+    {
+      "id": "hist_58",
+      "question": "Who unified Germany in the 19th century?",
+      "type": "text",
+      "answer": "Bismarck",
+      "explanation": "Otto von Bismarck was the Prussian statesman who unified Germany.",
+      "hint": "His surname is Bismarck.",
+      "level": 10
+    },
+    {
+      "id": "hist_59",
+      "question": "The Meiji Restoration modernized Japan in the late 19th century.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Meiji Restoration restored imperial rule and rapidly modernized Japan.",
+      "hint": "It happened after the Tokugawa shogunate.",
+      "level": 10
+    },
+    {
+      "id": "hist_60",
+      "question": "The Warsaw Pact was a Western military alliance.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Warsaw Pact was a Soviet-led Eastern Bloc military alliance.",
+      "hint": "It opposed NATO.",
+      "level": 10
+    },
+
+    {
+      "id": "hist_61",
+      "question": "Which empire was known for its road system and the city of Persepolis?",
+      "type": "multiple",
+      "options": ["Roman", "Persian", "Mongol", "Ottoman"],
+      "answer": "Persian",
+      "explanation": "The Achaemenid Persian Empire built the Royal Road and Persepolis.",
+      "hint": "It was ruled by Cyrus and Darius.",
+      "level": 11
+    },
+    {
+      "id": "hist_62",
+      "question": "Which country did Nazi Germany first annex in the Anschluss?",
+      "type": "multiple",
+      "options": ["Poland", "Austria", "Czechoslovakia", "Hungary"],
+      "answer": "Austria",
+      "explanation": "The Anschluss was the annexation of Austria by Nazi Germany in 1938.",
+      "hint": "It's a German-speaking neighbor.",
+      "level": 11
+    },
+    {
+      "id": "hist_63",
+      "question": "Who led the Haitian Revolution?",
+      "type": "text",
+      "answer": "Toussaint",
+      "explanation": "Toussaint Louverture was a key leader of the Haitian Revolution.",
+      "hint": "His first name was Toussaint.",
+      "level": 11
+    },
+    {
+      "id": "hist_64",
+      "question": "Who wrote 'Das Kapital'?",
+      "type": "text",
+      "answer": "Karl Marx",
+      "explanation": "Karl Marx wrote 'Das Kapital', a foundational text of communist theory.",
+      "hint": "Same author as 'The Communist Manifesto'.",
+      "level": 11
+    },
+    {
+      "id": "hist_65",
+      "question": "The Thirty Years' War was mainly fought in Central Europe.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Thirty Years' War ravaged much of Central Europe, especially the Holy Roman Empire.",
+      "hint": "Think of Germany and surrounding regions.",
+      "level": 11
+    },
+    {
+      "id": "hist_66",
+      "question": "The Taiping Rebellion occurred in Japan.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Taiping Rebellion was a massive civil war in China.",
+      "hint": "It happened in Qing China.",
+      "level": 11
+    },
+
+    {
+      "id": "hist_67",
+      "question": "Which empire built the city of Tenochtitlan?",
+      "type": "multiple",
+      "options": ["Inca", "Maya", "Aztec", "Olmec"],
+      "answer": "Aztec",
+      "explanation": "Tenochtitlan was the capital of the Aztec Empire.",
+      "hint": "It was on a lake where Mexico City is now.",
+      "level": 12
+    },
+    {
+      "id": "hist_68",
+      "question": "Which uprising in 1857 challenged British rule in India?",
+      "type": "multiple",
+      "options": ["Sepoy Mutiny", "Boxer Rebellion", "Taiping Rebellion", "Zulu War"],
+      "answer": "Sepoy Mutiny",
+      "explanation": "The Indian Rebellion of 1857 is often called the Sepoy Mutiny.",
+      "hint": "It involved Indian soldiers in British service.",
+      "level": 12
+    },
+    {
+      "id": "hist_69",
+      "question": "Who unified most of the Iberian Peninsula under Islam?",
+      "type": "text",
+      "answer": "Umayyads",
+      "explanation": "Umayyad forces conquered most of the Iberian Peninsula in the 8th century.",
+      "hint": "They ruled from Damascus and later Cordoba.",
+      "level": 12
+    },
+    {
+      "id": "hist_70",
+      "question": "Who was leader of the Viet Minh against French rule?",
+      "type": "text",
+      "answer": "Ho Chi Minh",
+      "explanation": "Ho Chi Minh led the Viet Minh in struggle against French colonial rule.",
+      "hint": "His family name is Ho.",
+      "level": 12
+    },
+    {
+      "id": "hist_71",
+      "question": "The Congress of Vienna aimed to restore order after Napoleon.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Congress of Vienna (1814–1815) sought to restore balance of power in Europe.",
+      "hint": "It followed Napoleon's defeat.",
+      "level": 12
+    },
+    {
+      "id": "hist_72",
+      "question": "The Bandung Conference was a meeting of European colonial powers.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The 1955 Bandung Conference gathered Asian and African nations.",
+      "hint": "It involved newly independent states, not colonizers.",
+      "level": 12
+    },
+
+    {
+      "id": "hist_73",
+      "question": "Which empire was associated with the Code of Hammurabi?",
+      "type": "multiple",
+      "options": ["Babylonian", "Assyrian", "Hittite", "Egyptian"],
+      "answer": "Babylonian",
+      "explanation": "The Code of Hammurabi was a Babylonian law code.",
+      "hint": "It came from Mesopotamia.",
+      "level": 13
+    },
+    {
+      "id": "hist_74",
+      "question": "Which event is often seen as the start of the Great Depression?",
+      "type": "multiple",
+      "options": ["Black Tuesday", "Black Friday", "Black Monday", "Black Thursday"],
+      "answer": "Black Tuesday",
+      "explanation": "The stock market crash of Black Tuesday in 1929 signaled the start of the Great Depression.",
+      "hint": "It was a day of the week.",
+      "level": 13
+    },
+    {
+      "id": "hist_75",
+      "question": "Who led the Puritans during the English Civil War?",
+      "type": "text",
+      "answer": "Cromwell",
+      "explanation": "Oliver Cromwell led Parliamentary forces and later ruled as Lord Protector.",
+      "hint": "His surname starts with C.",
+      "level": 13
+    },
+    {
+      "id": "hist_76",
+      "question": "Who launched the Cultural Revolution in China?",
+      "type": "text",
+      "answer": "Mao",
+      "explanation": "Mao Zedong initiated the Cultural Revolution in 1966.",
+      "hint": "Same leader who founded the PRC.",
+      "level": 13
+    },
+    {
+      "id": "hist_77",
+      "question": "The Peloponnesian War was fought between Athens and Sparta.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Peloponnesian War pitted Athens against Sparta and allies.",
+      "hint": "It was a Greek civil war.",
+      "level": 13
+    },
+    {
+      "id": "hist_78",
+      "question": "The Boer Wars were fought in North America.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Boer Wars were fought in South Africa between the British and Boer states.",
+      "hint": "They involved South African republics.",
+      "level": 13
+    },
+
+    {
+      "id": "hist_79",
+      "question": "Which empire did Charlemagne rule?",
+      "type": "multiple",
+      "options": ["Byzantine", "Holy Roman", "Frankish", "Carolingian"],
+      "answer": "Frankish",
+      "explanation": "Charlemagne ruled the Frankish Empire and was crowned Emperor in 800.",
+      "hint": "It was a Germanic kingdom.",
+      "level": 14
+    },
+    {
+      "id": "hist_80",
+      "question": "Which war is associated with trench warfare on the Western Front?",
+      "type": "multiple",
+      "options": ["World War I", "World War II", "Korean War", "Crimean War"],
+      "answer": "World War I",
+      "explanation": "World War I is infamous for trench warfare in France and Belgium.",
+      "hint": "It was fought from 1914 to 1918.",
+      "level": 14
+    },
+    {
+      "id": "hist_81",
+      "question": "Who led the nationalist movement that created modern Turkey?",
+      "type": "text",
+      "answer": "Ataturk",
+      "explanation": "Mustafa Kemal Atatürk led the Turkish National Movement and founded modern Turkey.",
+      "hint": "His surname means 'Father of the Turks'.",
+      "level": 14
+    },
+    {
+      "id": "hist_82",
+      "question": "Who wrote the 'Ninety-Five Theses'?",
+      "type": "text",
+      "answer": "Luther",
+      "explanation": "Martin Luther wrote the Ninety-Five Theses, sparking the Protestant Reformation.",
+      "hint": "His surname is Luther.",
+      "level": 14
+    },
+    {
+      "id": "hist_83",
+      "question": "The Battle of Hastings occurred in 1066.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Norman conquest of England climaxed at the Battle of Hastings in 1066.",
+      "hint": "Think of the famous year 1066.",
+      "level": 14
+    },
+    {
+      "id": "hist_84",
+      "question": "The Boxer Rebellion took place in India.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Boxer Rebellion was an anti-foreign uprising in China.",
+      "hint": "It targeted foreigners and Christians in China.",
+      "level": 14
+    },
+
+    {
+      "id": "hist_85",
+      "question": "Which empire is associated with the city of Timbuktu?",
+      "type": "multiple",
+      "options": ["Mali", "Songhai", "Ghana", "Benin"],
+      "answer": "Mali",
+      "explanation": "Timbuktu was a key city in the Mali Empire and later Songhai.",
+      "hint": "Mansa Musa ruled this empire.",
+      "level": 15
+    },
+    {
+      "id": "hist_86",
+      "question": "Which doctrine justified U.S. intervention in Latin America in the early 20th century?",
+      "type": "multiple",
+      "options": ["Monroe Doctrine", "Truman Doctrine", "Roosevelt Corollary", "Marshall Plan"],
+      "answer": "Roosevelt Corollary",
+      "explanation": "The Roosevelt Corollary to the Monroe Doctrine justified U.S. intervention.",
+      "hint": "It's a corollary, not the original doctrine.",
+      "level": 15
+    },
+    {
+      "id": "hist_87",
+      "question": "Who led the Islamic Revolution in Iran in 1979?",
+      "type": "text",
+      "answer": "Khomeini",
+      "explanation": "Ayatollah Khomeini led the 1979 Iranian Revolution.",
+      "hint": "His title was Ayatollah.",
+      "level": 15
+    },
+    {
+      "id": "hist_88",
+      "question": "Who was the architect of perestroika in the Soviet Union?",
+      "type": "text",
+      "answer": "Gorbachev",
+      "explanation": "Mikhail Gorbachev introduced perestroika and glasnost reforms.",
+      "hint": "His surname starts with G.",
+      "level": 15
+    },
+    {
+      "id": "hist_89",
+      "question": "The Khmer Rouge ruled Cambodia in the 1970s.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Khmer Rouge controlled Cambodia from 1975 to 1979.",
+      "hint": "They were led by Pol Pot.",
+      "level": 15
+    },
+    {
+      "id": "hist_90",
+      "question": "The Safavid Empire was centered in Egypt.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Safavid Empire was centered in Persia (modern Iran).",
+      "hint": "Its capital was in Persia, not along the Nile.",
+      "level": 15
+    },
+
+    {
+      "id": "hist_91",
+      "question": "Which empire is linked to the city of Angkor?",
+      "type": "multiple",
+      "options": ["Khmer", "Thai", "Srivijaya", "Majapahit"],
+      "answer": "Khmer",
+      "explanation": "Angkor was the capital of the Khmer Empire.",
+      "hint": "It is in modern Cambodia.",
+      "level": 16
+    },
+    {
+      "id": "hist_92",
+      "question": "Which conflict is associated with the policy of appeasement?",
+      "type": "multiple",
+      "options": ["World War I", "World War II", "Korean War", "Cold War"],
+      "answer": "World War II",
+      "explanation": "Appeasement is linked to policies toward Nazi Germany before World War II.",
+      "hint": "It involved letting Hitler seize territory.",
+      "level": 16
+    },
+    {
+      "id": "hist_93",
+      "question": "Who led the slave revolt that founded Haiti?",
+      "type": "text",
+      "answer": "Toussaint",
+      "explanation": "Toussaint Louverture was a central leader of the Haitian Revolution.",
+      "hint": "His first name is often used alone.",
+      "level": 16
+    },
+    {
+      "id": "hist_94",
+      "question": "Who was assassinated in Sarajevo in 1914?",
+      "type": "text",
+      "answer": "Ferdinand",
+      "explanation": "Archduke Franz Ferdinand's assassination triggered World War I.",
+      "hint": "His surname begins with F.",
+      "level": 16
+    },
+    {
+      "id": "hist_95",
+      "question": "The Long March was a key event in Chinese Communist history.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Long March was a strategic retreat that shaped the CCP.",
+      "hint": "It involved a long trek across China.",
+      "level": 16
+    },
+    {
+      "id": "hist_96",
+      "question": "The Emancipation Proclamation ended slavery worldwide.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Emancipation Proclamation applied only to Confederate states; slavery persisted elsewhere.",
+      "hint": "It was specific to the U.S. Civil War.",
+      "level": 16
+    },
+
+    {
+      "id": "hist_97",
+      "question": "Which empire used the title 'Caliph' for its rulers and was centered in Baghdad at its height?",
+      "type": "multiple",
+      "options": ["Umayyad", "Abbasid", "Ottoman", "Fatimid"],
+      "answer": "Abbasid",
+      "explanation": "The Abbasid Caliphate ruled from Baghdad during its golden age.",
+      "hint": "It followed the Umayyads.",
+      "level": 17
+    },
+    {
+      "id": "hist_98",
+      "question": "Which crisis in 1962 brought the U.S. and USSR close to nuclear war?",
+      "type": "multiple",
+      "options": ["Berlin Crisis", "Cuban Missile", "Korean Crisis", "Suez Crisis"],
+      "answer": "Cuban Missile",
+      "explanation": "The Cuban Missile Crisis in 1962 nearly led to nuclear war.",
+      "hint": "It involved missiles in the Caribbean.",
+      "level": 17
+    },
+    {
+      "id": "hist_99",
+      "question": "Who led Yugoslavia as a non-aligned communist leader?",
+      "type": "text",
+      "answer": "Tito",
+      "explanation": "Josip Broz Tito led socialist Yugoslavia and pursued non-alignment.",
+      "hint": "His nickname was Tito.",
+      "level": 17
+    },
+    {
+      "id": "hist_100",
+      "question": "Who was South Africa's first black president?",
+      "type": "text",
+      "answer": "Mandela",
+      "explanation": "Nelson Mandela became South Africa's first black president in 1994.",
+      "hint": "His surname is Mandela.",
+      "level": 17
+    },
+    {
+      "id": "hist_101",
+      "question": "The Rwandan genocide took place in 1994.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Rwandan genocide occurred over about 100 days in 1994.",
+      "hint": "It happened in the mid-1990s.",
+      "level": 17
+    },
+    {
+      "id": "hist_102",
+      "question": "The Spanish Inquisition targeted only Protestants.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Spanish Inquisition targeted various groups including conversos and alleged heretics.",
+      "hint": "It began before Protestantism existed.",
+      "level": 17
+    }
+  ],
+  "geography": [
+    {
+      "id": "geo_1",
+      "question": "Which continent is Egypt in?",
+      "type": "multiple",
+      "options": ["Asia", "Africa", "Europe", "Australia"],
+      "answer": "Africa",
+      "explanation": "Egypt is located in the northeast corner of Africa.",
+      "hint": "Same continent as Nigeria.",
+      "level": 1
+    },
+    {
+      "id": "geo_2",
+      "question": "Which ocean borders India to the south?",
+      "type": "multiple",
+      "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+      "answer": "Indian",
+      "explanation": "India is bordered to the south by the Indian Ocean.",
+      "hint": "Named after the country itself.",
+      "level": 1
+    },
+    {
+      "id": "geo_3",
+      "question": "Capital of France?",
+      "type": "text",
+      "answer": "Paris",
+      "explanation": "Paris is the capital and largest city of France.",
+      "hint": "City of Lights.",
+      "level": 1
+    },
+    {
+      "id": "geo_4",
+      "question": "Largest ocean on Earth?",
+      "type": "text",
+      "answer": "Pacific",
+      "explanation": "The Pacific Ocean is the largest and deepest ocean.",
+      "hint": "Between Asia and the Americas.",
+      "level": 1
+    },
+    {
+      "id": "geo_5",
+      "question": "Africa is larger than Europe.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Africa is the second-largest continent, bigger than Europe.",
+      "hint": "Look at a world map.",
+      "level": 1
+    },
+    {
+      "id": "geo_6",
+      "question": "The Sahara Desert is in South America.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Sahara Desert is in North Africa, not South America.",
+      "hint": "Think of Egypt and Morocco.",
+      "level": 1
+    },
+
+    {
+      "id": "geo_7",
+      "question": "Which country is famous for the Great Wall?",
+      "type": "multiple",
+      "options": ["China", "India", "Mexico", "Italy"],
+      "answer": "China",
+      "explanation": "The Great Wall is one of China's most famous landmarks.",
+      "hint": "A large Asian country.",
+      "level": 2
+    },
+    {
+      "id": "geo_8",
+      "question": "Which continent is Brazil in?",
+      "type": "multiple",
+      "options": ["Africa", "Asia", "South America", "Europe"],
+      "answer": "South America",
+      "explanation": "Brazil is the largest country in South America.",
+      "hint": "Same continent as Argentina.",
+      "level": 2
+    },
+    {
+      "id": "geo_9",
+      "question": "Capital of Japan?",
+      "type": "text",
+      "answer": "Tokyo",
+      "explanation": "Tokyo is the capital city of Japan.",
+      "hint": "A huge city with neon lights.",
+      "level": 2
+    },
+    {
+      "id": "geo_10",
+      "question": "Largest country by area?",
+      "type": "text",
+      "answer": "Russia",
+      "explanation": "Russia is the largest country in the world by land area.",
+      "hint": "It spans Europe and Asia.",
+      "level": 2
+    },
+    {
+      "id": "geo_11",
+      "question": "The equator passes through Africa.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The equator crosses several African countries like Kenya.",
+      "hint": "Think of central Africa.",
+      "level": 2
+    },
+    {
+      "id": "geo_12",
+      "question": "Greenland is a continent.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Greenland is a large island, part of North America, not a continent.",
+      "hint": "There are only seven continents.",
+      "level": 2
+    },
+
+    {
+      "id": "geo_13",
+      "question": "Which river runs through Egypt?",
+      "type": "multiple",
+      "options": ["Nile", "Amazon", "Danube", "Yangtze"],
+      "answer": "Nile",
+      "explanation": "The Nile River flows north through Egypt into the Mediterranean.",
+      "hint": "One of the world's longest rivers.",
+      "level": 3
+    },
+    {
+      "id": "geo_14",
+      "question": "Which city is known as the Big Apple?",
+      "type": "multiple",
+      "options": ["London", "New York", "Chicago", "Paris"],
+      "answer": "New York",
+      "explanation": "New York City is nicknamed the Big Apple.",
+      "hint": "It has Times Square.",
+      "level": 3
+    },
+    {
+      "id": "geo_15",
+      "question": "Capital of Canada?",
+      "type": "text",
+      "answer": "Ottawa",
+      "explanation": "Ottawa is the capital city of Canada.",
+      "hint": "Not Toronto.",
+      "level": 3
+    },
+    {
+      "id": "geo_16",
+      "question": "Highest mountain on Earth?",
+      "type": "text",
+      "answer": "Everest",
+      "explanation": "Mount Everest is the highest mountain above sea level.",
+      "hint": "On the Nepal–China border.",
+      "level": 3
+    },
+    {
+      "id": "geo_17",
+      "question": "There are seven continents on Earth.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Most models count seven continents: Africa, Antarctica, Asia, Europe, North America, South America, and Australia.",
+      "hint": "Common school fact.",
+      "level": 3
+    },
+    {
+      "id": "geo_18",
+      "question": "The Amazon River is in Africa.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Amazon River flows through South America, mainly Brazil.",
+      "hint": "Think of Brazil.",
+      "level": 3
+    },
+
+    {
+      "id": "geo_19",
+      "question": "Which sea lies between Europe and Africa?",
+      "type": "multiple",
+      "options": ["Baltic", "Mediterranean", "Caribbean", "Black"],
+      "answer": "Mediterranean",
+      "explanation": "The Mediterranean Sea separates southern Europe from northern Africa.",
+      "hint": "Touching Italy and Egypt.",
+      "level": 4
+    },
+    {
+      "id": "geo_20",
+      "question": "Which country has the city of Sydney?",
+      "type": "multiple",
+      "options": ["USA", "Australia", "UK", "Canada"],
+      "answer": "Australia",
+      "explanation": "Sydney is a major city on the east coast of Australia.",
+      "hint": "Same country as Canberra.",
+      "level": 4
+    },
+    {
+      "id": "geo_21",
+      "question": "Capital of Italy?",
+      "type": "text",
+      "answer": "Rome",
+      "explanation": "Rome is the capital city of Italy.",
+      "hint": "Ancient empire center.",
+      "level": 4
+    },
+    {
+      "id": "geo_22",
+      "question": "World's longest river? (by many measures)",
+      "type": "text",
+      "answer": "Nile",
+      "explanation": "The Nile is often cited as the world's longest river, though some argue for the Amazon.",
+      "hint": "Flows through Egypt.",
+      "level": 4
+    },
+    {
+      "id": "geo_23",
+      "question": "The Arctic is mostly ocean covered by ice.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Arctic region is largely an ice-covered ocean surrounded by land.",
+      "hint": "Opposite end from Antarctica.",
+      "level": 4
+    },
+    {
+      "id": "geo_24",
+      "question": "The Great Barrier Reef is off the coast of India.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Great Barrier Reef is off the coast of Australia.",
+      "hint": "Think of Queensland.",
+      "level": 4
+    },
+
+    {
+      "id": "geo_25",
+      "question": "Which continent is completely in the Southern Hemisphere?",
+      "type": "multiple",
+      "options": ["Europe", "Asia", "Australia", "North America"],
+      "answer": "Australia",
+      "explanation": "Australia is entirely in the Southern Hemisphere.",
+      "hint": "Also called Oceania's main landmass.",
+      "level": 5
+    },
+    {
+      "id": "geo_26",
+      "question": "Which desert covers much of northern Africa?",
+      "type": "multiple",
+      "options": ["Gobi", "Sahara", "Kalahari", "Atacama"],
+      "answer": "Sahara",
+      "explanation": "The Sahara Desert spans much of North Africa.",
+      "hint": "Largest hot desert.",
+      "level": 5
+    },
+    {
+      "id": "geo_27",
+      "question": "Capital of Spain?",
+      "type": "text",
+      "answer": "Madrid",
+      "explanation": "Madrid is the capital and largest city of Spain.",
+      "hint": "Home to Real Madrid.",
+      "level": 5
+    },
+    {
+      "id": "geo_28",
+      "question": "Tallest waterfall by height? (Angel ___)",
+      "type": "text",
+      "answer": "Falls",
+      "explanation": "Angel Falls in Venezuela is one of the tallest waterfalls.",
+      "hint": "Angel _____.",
+      "level": 5
+    },
+    {
+      "id": "geo_29",
+      "question": "Most of Earth's freshwater is stored in ice and glaciers.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "A large portion of freshwater is locked in ice caps and glaciers.",
+      "hint": "Think of polar ice.",
+      "level": 5
+    },
+    {
+      "id": "geo_30",
+      "question": "All deserts are hot and sandy.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Some deserts are cold or rocky, like the Gobi and Antarctica.",
+      "hint": "Remember polar deserts.",
+      "level": 5
+    },
+
+    {
+      "id": "geo_31",
+      "question": "Which country has the city of Cairo?",
+      "type": "multiple",
+      "options": ["Turkey", "Egypt", "Iran", "Sudan"],
+      "answer": "Egypt",
+      "explanation": "Cairo is the capital of Egypt.",
+      "hint": "Same country as the pyramids.",
+      "level": 6
+    },
+    {
+      "id": "geo_32",
+      "question": "Which mountain range separates Europe and Asia in Russia?",
+      "type": "multiple",
+      "options": ["Andes", "Alps", "Urals", "Himalayas"],
+      "answer": "Urals",
+      "explanation": "The Ural Mountains are often considered the boundary between Europe and Asia.",
+      "hint": "Short name starting with U.",
+      "level": 6
+    },
+    {
+      "id": "geo_33",
+      "question": "Capital of South Korea?",
+      "type": "text",
+      "answer": "Seoul",
+      "explanation": "Seoul is the capital and largest city of South Korea.",
+      "hint": "Sounds like 'soul'.",
+      "level": 6
+    },
+    {
+      "id": "geo_34",
+      "question": "Largest island in the world?",
+      "type": "text",
+      "answer": "Greenland",
+      "explanation": "Greenland is the world's largest island that is not a continent.",
+      "hint": "Very icy despite its name.",
+      "level": 6
+    },
+    {
+      "id": "geo_35",
+      "question": "The Tropic of Cancer lies north of the equator.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Tropic of Cancer is at about 23.5° north latitude.",
+      "hint": "Cancer is above the equator.",
+      "level": 6
+    },
+    {
+      "id": "geo_36",
+      "question": "The Dead Sea is above sea level.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Dead Sea's shore is one of the lowest points on Earth's land surface.",
+      "hint": "It lies far below sea level.",
+      "level": 6
+    },
+
+    {
+      "id": "geo_37",
+      "question": "Which country is shaped like a boot?",
+      "type": "multiple",
+      "options": ["Spain", "Italy", "Norway", "Chile"],
+      "answer": "Italy",
+      "explanation": "Italy is famously shaped like a high-heeled boot.",
+      "hint": "Capital is Rome.",
+      "level": 7
+    },
+    {
+      "id": "geo_38",
+      "question": "Which strait separates Europe from Asia near Turkey?",
+      "type": "multiple",
+      "options": ["Gibraltar", "Bosporus", "Hormuz", "Malacca"],
+      "answer": "Bosporus",
+      "explanation": "The Bosporus Strait runs through Istanbul and separates Europe and Asia.",
+      "hint": "Strait in Istanbul.",
+      "level": 7
+    },
+    {
+      "id": "geo_39",
+      "question": "Capital of Argentina?",
+      "type": "text",
+      "answer": "Buenos Aires",
+      "explanation": "Buenos Aires is the capital and largest city of Argentina.",
+      "hint": "Famous for tango.",
+      "level": 7
+    },
+    {
+      "id": "geo_40",
+      "question": "Sea between Saudi Arabia and Africa?",
+      "type": "text",
+      "answer": "Red Sea",
+      "explanation": "The Red Sea lies between northeast Africa and the Arabian Peninsula.",
+      "hint": "Named after a color.",
+      "level": 7
+    },
+    {
+      "id": "geo_41",
+      "question": "The Himalayas are in Asia.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Himalayan range stretches across several Asian countries.",
+      "hint": "Includes Everest.",
+      "level": 7
+    },
+    {
+      "id": "geo_42",
+      "question": "The Rhine River flows through South America.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Rhine flows through Europe, including Germany and the Netherlands.",
+      "hint": "Think of western Europe.",
+      "level": 7
+    },
+
+    {
+      "id": "geo_43",
+      "question": "Which desert is in northern China and Mongolia?",
+      "type": "multiple",
+      "options": ["Sahara", "Gobi", "Atacama", "Kalahari"],
+      "answer": "Gobi",
+      "explanation": "The Gobi Desert lies in northern China and southern Mongolia.",
+      "hint": "Name starts with G.",
+      "level": 8
+    },
+    {
+      "id": "geo_44",
+      "question": "Which canal connects the Mediterranean Sea to the Red Sea?",
+      "type": "multiple",
+      "options": ["Panama", "Suez", "Kiel", "Corinth"],
+      "answer": "Suez",
+      "explanation": "The Suez Canal connects the Mediterranean and Red Seas through Egypt.",
+      "hint": "Located in Egypt.",
+      "level": 8
+    },
+    {
+      "id": "geo_45",
+      "question": "Capital of Nigeria?",
+      "type": "text",
+      "answer": "Abuja",
+      "explanation": "Abuja is the capital city of Nigeria.",
+      "hint": "Not Lagos.",
+      "level": 8
+    },
+    {
+      "id": "geo_46",
+      "question": "Largest lake in Africa?",
+      "type": "text",
+      "answer": "Victoria",
+      "explanation": "Lake Victoria is Africa's largest lake by area.",
+      "hint": "Shares name with a British queen.",
+      "level": 8
+    },
+    {
+      "id": "geo_47",
+      "question": "Most of the Amazon rainforest is in Brazil.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Brazil contains the largest share of the Amazon rainforest.",
+      "hint": "Covers much of northern Brazil.",
+      "level": 8
+    },
+    {
+      "id": "geo_48",
+      "question": "Iceland is located in the Mediterranean Sea.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Iceland lies in the North Atlantic Ocean.",
+      "hint": "Far north of the UK.",
+      "level": 8
+    },
+
+    {
+      "id": "geo_49",
+      "question": "Which country has the most people?",
+      "type": "multiple",
+      "options": ["USA", "China", "India", "Russia"],
+      "answer": "China",
+      "explanation": "China has been the most populous country, though India is very close.",
+      "hint": "Largest population in East Asia.",
+      "level": 9
+    },
+    {
+      "id": "geo_50",
+      "question": "Which US state is the largest by area?",
+      "type": "multiple",
+      "options": ["Texas", "Alaska", "California", "Montana"],
+      "answer": "Alaska",
+      "explanation": "Alaska is the largest US state by land area.",
+      "hint": "It's very far north.",
+      "level": 9
+    },
+    {
+      "id": "geo_51",
+      "question": "Capital of Kenya?",
+      "type": "text",
+      "answer": "Nairobi",
+      "explanation": "Nairobi is the capital and largest city of Kenya.",
+      "hint": "Important East African hub.",
+      "level": 9
+    },
+    {
+      "id": "geo_52",
+      "question": "World's deepest known ocean trench? (Mariana ___)",
+      "type": "text",
+      "answer": "Trench",
+      "explanation": "The Mariana Trench in the Pacific is the deepest known ocean trench.",
+      "hint": "Mariana _____.",
+      "level": 9
+    },
+    {
+      "id": "geo_53",
+      "question": "The Andes run along the western edge of South America.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Andes Mountains stretch along South America's western side.",
+      "hint": "Think of Chile and Peru.",
+      "level": 9
+    },
+    {
+      "id": "geo_54",
+      "question": "The Danube River flows through only one European country.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Danube passes through or borders many countries in Europe.",
+      "hint": "It crosses multiple capitals.",
+      "level": 9
+    },
+
+    {
+      "id": "geo_55",
+      "question": "Which city lies on two continents?",
+      "type": "multiple",
+      "options": ["Cairo", "Istanbul", "Tokyo", "Lagos"],
+      "answer": "Istanbul",
+      "explanation": "Istanbul spans both Europe and Asia.",
+      "hint": "Largest city in Turkey.",
+      "level": 10
+    },
+    {
+      "id": "geo_56",
+      "question": "Which African country is landlocked?",
+      "type": "multiple",
+      "options": ["Kenya", "Nigeria", "Uganda", "Morocco"],
+      "answer": "Uganda",
+      "explanation": "Uganda has no coastline, while the others touch the sea.",
+      "hint": "Its capital is Kampala.",
+      "level": 10
+    },
+    {
+      "id": "geo_57",
+      "question": "Capital of Saudi Arabia?",
+      "type": "text",
+      "answer": "Riyadh",
+      "explanation": "Riyadh is the capital and largest city of Saudi Arabia.",
+      "hint": "Located in the desert interior.",
+      "level": 10
+    },
+    {
+      "id": "geo_58",
+      "question": "Main mountain range in western North America?",
+      "type": "text",
+      "answer": "Rockies",
+      "explanation": "The Rocky Mountains stretch from Canada into the USA.",
+      "hint": "Short for Rocky Mountains.",
+      "level": 10
+    },
+    {
+      "id": "geo_59",
+      "question": "Most of Earth's volcanoes lie along plate boundaries.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Volcanic activity is common near tectonic plate edges.",
+      "hint": "Think of the Ring of Fire.",
+      "level": 10
+    },
+    {
+      "id": "geo_60",
+      "question": "All islands are formed by volcanoes.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Some islands are coral atolls or parts of continents, not volcanic.",
+      "hint": "Not every island has lava.",
+      "level": 10
+    },
+
+    {
+      "id": "geo_61",
+      "question": "Which river flows through the city of London?",
+      "type": "multiple",
+      "options": ["Seine", "Thames", "Rhine", "Elbe"],
+      "answer": "Thames",
+      "explanation": "The River Thames flows through London.",
+      "hint": "Starts with T.",
+      "level": 11
+    },
+    {
+      "id": "geo_62",
+      "question": "Which major line of latitude runs at 0 degrees?",
+      "type": "multiple",
+      "options": ["Equator", "Tropic of Cancer", "Arctic Circle", "Prime Meridian"],
+      "answer": "Equator",
+      "explanation": "The equator circles Earth at 0° latitude.",
+      "hint": "Divides north and south.",
+      "level": 11
+    },
+    {
+      "id": "geo_63",
+      "question": "Capital of Thailand?",
+      "type": "text",
+      "answer": "Bangkok",
+      "explanation": "Bangkok is the capital and largest city of Thailand.",
+      "hint": "Famous for its canals and temples.",
+      "level": 11
+    },
+    {
+      "id": "geo_64",
+      "question": "Large bay between India and Myanmar?",
+      "type": "text",
+      "answer": "Bay of Bengal",
+      "explanation": "The Bay of Bengal lies east of India.",
+      "hint": "Named after a region in India.",
+      "level": 11
+    },
+    {
+      "id": "geo_65",
+      "question": "Most earthquakes occur along tectonic plate boundaries.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Plates grinding or colliding cause many quakes.",
+      "hint": "Plates are not still.",
+      "level": 11
+    },
+    {
+      "id": "geo_66",
+      "question": "The Prime Meridian runs through New York City.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Prime Meridian runs through Greenwich in London.",
+      "hint": "Think of Greenwich.",
+      "level": 11
+    },
+
+    {
+      "id": "geo_67",
+      "question": "Which African lake forms the source of the White Nile?",
+      "type": "multiple",
+      "options": ["Tanganyika", "Malawi", "Victoria", "Chad"],
+      "answer": "Victoria",
+      "explanation": "Lake Victoria feeds the White Nile.",
+      "hint": "Named after a queen.",
+      "level": 12
+    },
+    {
+      "id": "geo_68",
+      "question": "Which peninsula contains Spain and Portugal?",
+      "type": "multiple",
+      "options": ["Balkan", "Iberian", "Arabian", "Scandinavian"],
+      "answer": "Iberian",
+      "explanation": "Spain and Portugal occupy the Iberian Peninsula.",
+      "hint": "Starts with I.",
+      "level": 12
+    },
+    {
+      "id": "geo_69",
+      "question": "Capital of New Zealand?",
+      "type": "text",
+      "answer": "Wellington",
+      "explanation": "Wellington is the capital city of New Zealand.",
+      "hint": "Not Auckland.",
+      "level": 12
+    },
+    {
+      "id": "geo_70",
+      "question": "Largest desert on Earth by area?",
+      "type": "text",
+      "answer": "Antarctica",
+      "explanation": "Antarctica is technically Earth's largest desert.",
+      "hint": "A frozen continent.",
+      "level": 12
+    },
+    {
+      "id": "geo_71",
+      "question": "Most of Earth's land is in the Northern Hemisphere.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Northern Hemisphere contains more land than the Southern.",
+      "hint": "Look at global maps.",
+      "level": 12
+    },
+    {
+      "id": "geo_72",
+      "question": "The Caspian Sea is a freshwater lake.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Caspian Sea is a large saltwater lake.",
+      "hint": "It is quite salty.",
+      "level": 12
+    },
+
+    {
+      "id": "geo_73",
+      "question": "Which current warms Western Europe?",
+      "type": "multiple",
+      "options": ["Canary", "Gulf Stream", "Benguela", "Peru"],
+      "answer": "Gulf Stream",
+      "explanation": "The Gulf Stream brings warm water to Western Europe.",
+      "hint": "Starts in the Gulf of Mexico.",
+      "level": 13
+    },
+    {
+      "id": "geo_74",
+      "question": "Which Asian country is landlocked?",
+      "type": "multiple",
+      "options": ["Japan", "Laos", "Vietnam", "Malaysia"],
+      "answer": "Laos",
+      "explanation": "Laos has no coastline, while the others border seas.",
+      "hint": "Between Thailand and Vietnam.",
+      "level": 13
+    },
+    {
+      "id": "geo_75",
+      "question": "Capital of Switzerland?",
+      "type": "text",
+      "answer": "Bern",
+      "explanation": "Bern is the de facto capital of Switzerland.",
+      "hint": "Not Zurich or Geneva.",
+      "level": 13
+    },
+    {
+      "id": "geo_76",
+      "question": "Large inland sea between Europe and Asia?",
+      "type": "text",
+      "answer": "Black Sea",
+      "explanation": "The Black Sea lies between eastern Europe and western Asia.",
+      "hint": "Named after a color.",
+      "level": 13
+    },
+    {
+      "id": "geo_77",
+      "question": "The Rockies extend into both Canada and the USA.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The Rocky Mountains span parts of Canada and the United States.",
+      "hint": "Crosses the border.",
+      "level": 13
+    },
+    {
+      "id": "geo_78",
+      "question": "The Nile flows south from the Mediterranean Sea.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The Nile flows northward into the Mediterranean.",
+      "hint": "Its flow direction is unusual.",
+      "level": 13
+    },
+
+    {
+      "id": "geo_79",
+      "question": "Which mountain is the highest in Africa?",
+      "type": "multiple",
+      "options": ["Kenya", "Atlas", "Kilimanjaro", "Drakensberg"],
+      "answer": "Kilimanjaro",
+      "explanation": "Mount Kilimanjaro in Tanzania is Africa's highest peak.",
+      "hint": "Its name starts with K.",
+      "level": 14
+    },
+    {
+      "id": "geo_80",
+      "question": "Which European river empties into the Black Sea?",
+      "type": "multiple",
+      "options": ["Seine", "Danube", "Rhine", "Po"],
+      "answer": "Danube",
+      "explanation": "The Danube flows into the Black Sea via Romania and Ukraine.",
+      "hint": "It passes through Vienna and Budapest.",
+      "level": 14
+    },
+    {
+      "id": "geo_81",
+      "question": "Capital of Pakistan?",
+      "type": "text",
+      "answer": "Islamabad",
+      "explanation": "Islamabad is the capital city of Pakistan.",
+      "hint": "Not Karachi or Lahore.",
+      "level": 14
+    },
+    {
+      "id": "geo_82",
+      "question": "Narrow waterway between Africa and Arabian Peninsula?",
+      "type": "text",
+      "answer": "Red Sea",
+      "explanation": "The Red Sea separates northeast Africa from the Arabian Peninsula.",
+      "hint": "Named for a color.",
+      "level": 14
+    },
+    {
+      "id": "geo_83",
+      "question": "Monsoons strongly affect South Asia's climate.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Seasonal monsoon winds bring heavy rains to South Asia.",
+      "hint": "Think of India's rainy season.",
+      "level": 14
+    },
+    {
+      "id": "geo_84",
+      "question": "All of Russia lies in Europe.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "A large part of Russia extends into Asia.",
+      "hint": "It is a transcontinental state.",
+      "level": 14
+    },
+
+    {
+      "id": "geo_85",
+      "question": "Which country entirely surrounds Lesotho?",
+      "type": "multiple",
+      "options": ["Botswana", "South Africa", "Zimbabwe", "Namibia"],
+      "answer": "South Africa",
+      "explanation": "Lesotho is an enclave fully surrounded by South Africa.",
+      "hint": "A major country at Africa's southern tip.",
+      "level": 15
+    },
+    {
+      "id": "geo_86",
+      "question": "Which strait connects the Atlantic Ocean to the Mediterranean Sea?",
+      "type": "multiple",
+      "options": ["Bosporus", "Hormuz", "Gibraltar", "Magellan"],
+      "answer": "Gibraltar",
+      "explanation": "The Strait of Gibraltar links the Atlantic and Mediterranean.",
+      "hint": "Between Spain and Morocco.",
+      "level": 15
+    },
+    {
+      "id": "geo_87",
+      "question": "Capital of Kazakhstan?",
+      "type": "text",
+      "answer": "Astana",
+      "explanation": "Astana (also called Nur-Sultan for a time) is Kazakhstan's capital.",
+      "hint": "Name starts with A.",
+      "level": 15
+    },
+    {
+      "id": "geo_88",
+      "question": "Long narrow country along South America's Pacific coast?",
+      "type": "text",
+      "answer": "Chile",
+      "explanation": "Chile stretches along the Pacific coast of South America.",
+      "hint": "Its capital is Santiago.",
+      "level": 15
+    },
+    {
+      "id": "geo_89",
+      "question": "Subduction zones often create deep ocean trenches.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Where one plate dives under another, deep trenches form.",
+      "hint": "Think of the Mariana Trench.",
+      "level": 15
+    },
+    {
+      "id": "geo_90",
+      "question": "All equatorial regions are extremely hot deserts.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Many equatorial areas are humid rainforests.",
+      "hint": "Think of the Amazon.",
+      "level": 15
+    },
+
+    {
+      "id": "geo_91",
+      "question": "Which city is the capital of Ethiopia?",
+      "type": "multiple",
+      "options": ["Nairobi", "Addis Ababa", "Kampala", "Khartoum"],
+      "answer": "Addis Ababa",
+      "explanation": "Addis Ababa is Ethiopia's capital and largest city.",
+      "hint": "Name starts with Addis.",
+      "level": 16
+    },
+    {
+      "id": "geo_92",
+      "question": "Which region lies between the Tigris and Euphrates rivers?",
+      "type": "multiple",
+      "options": ["Levant", "Mesopotamia", "Maghreb", "Sahara"],
+      "answer": "Mesopotamia",
+      "explanation": "Mesopotamia, the land between the rivers, is in modern Iraq and Syria.",
+      "hint": "Name means 'between rivers'.",
+      "level": 16
+    },
+    {
+      "id": "geo_93",
+      "question": "Capital of the Philippines?",
+      "type": "text",
+      "answer": "Manila",
+      "explanation": "Manila is the capital of the Philippines.",
+      "hint": "On the island of Luzon.",
+      "level": 16
+    },
+    {
+      "id": "geo_94",
+      "question": "Large inland sea between Iran and Arabian Peninsula?",
+      "type": "text",
+      "answer": "Persian Gulf",
+      "explanation": "The Persian Gulf lies between Iran and the Arabian Peninsula.",
+      "hint": "Also called the Gulf.",
+      "level": 16
+    },
+    {
+      "id": "geo_95",
+      "question": "Orographic rainfall occurs when moist air rises over mountains.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Mountains force air up, cooling it and causing rain.",
+      "hint": "Common on windward slopes.",
+      "level": 16
+    },
+    {
+      "id": "geo_96",
+      "question": "All tropical climates have a dry season only.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Some tropical zones are wet year-round, others have distinct wet and dry seasons.",
+      "hint": "Consider rainforests.",
+      "level": 16
+    },
+
+    {
+      "id": "geo_97",
+      "question": "Which river forms much of the border between Mexico and the USA?",
+      "type": "multiple",
+      "options": ["Colorado", "Rio Grande", "Missouri", "Columbia"],
+      "answer": "Rio Grande",
+      "explanation": "The Rio Grande runs along part of the US–Mexico border.",
+      "hint": "Its name means 'big river' in Spanish.",
+      "level": 17
+    },
+    {
+      "id": "geo_98",
+      "question": "Which current flows along the west coast of South America bringing cold water?",
+      "type": "multiple",
+      "options": ["Gulf Stream", "Kuroshio", "Humboldt", "Agulhas"],
+      "answer": "Humboldt",
+      "explanation": "The Humboldt (Peru) Current brings cold water to South America's west coast.",
+      "hint": "Also called the Peru Current.",
+      "level": 17
+    },
+    {
+      "id": "geo_99",
+      "question": "Capital of Iceland?",
+      "type": "text",
+      "answer": "Reykjavik",
+      "explanation": "Reykjavik is the capital and largest city of Iceland.",
+      "hint": "Its name starts with Reyk.",
+      "level": 17
+    },
+    {
+      "id": "geo_100",
+      "question": "Central Asian region of grassland stretching from Ukraine to Mongolia?",
+      "type": "text",
+      "answer": "Steppe",
+      "explanation": "The Eurasian steppe is a vast grassland belt across Eurasia.",
+      "hint": "A treeless plain.",
+      "level": 17
+    },
+    {
+      "id": "geo_101",
+      "question": "Subtropical high-pressure belts are linked to many major deserts.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Descending dry air at subtropical highs creates desert belts.",
+      "hint": "Think of Sahara and Arabian deserts.",
+      "level": 17
+    },
+    {
+      "id": "geo_102",
+      "question": "All coastlines are stable and never change shape.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Coastlines erode and shift due to waves, tides, and sea level change.",
+      "hint": "Beaches can grow or shrink.",
+      "level": 17
+    }
+  ],
+  "science": [
+    {
+      "id": "sci_1",
+      "question": "What planet is known as the Red Planet?",
+      "type": "multiple",
+      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "answer": "Mars",
+      "explanation": "Mars appears reddish due to iron oxide on its surface.",
+      "hint": "Fourth planet from the sun.",
+      "level": 1
+    },
+    {
+      "id": "sci_2",
+      "question": "What gas do humans need to breathe?",
+      "type": "multiple",
+      "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"],
+      "answer": "Oxygen",
+      "explanation": "Humans need oxygen for cellular respiration.",
+      "hint": "Makes up about 21% of air.",
+      "level": 1
+    },
+    {
+      "id": "sci_3",
+      "question": "Center of an atom?",
+      "type": "text",
+      "answer": "Nucleus",
+      "explanation": "The nucleus contains protons and neutrons at an atom's center.",
+      "hint": "Shared name with a cell part.",
+      "level": 1
+    },
+    {
+      "id": "sci_4",
+      "question": "Force that pulls objects down?",
+      "type": "text",
+      "answer": "Gravity",
+      "explanation": "Gravity is the force of attraction between masses.",
+      "hint": "Keeps us on Earth.",
+      "level": 1
+    },
+    {
+      "id": "sci_5",
+      "question": "The sun is a star.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The sun is a typical main-sequence star.",
+      "hint": "It's not a planet.",
+      "level": 1
+    },
+    {
+      "id": "sci_6",
+      "question": "Humans can live on the moon without a suit.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The moon has no breathable air or pressure.",
+      "hint": "Astronauts need protection.",
+      "level": 1
+    },
+
+    {
+      "id": "sci_7",
+      "question": "What is H2O commonly called?",
+      "type": "multiple",
+      "options": ["Salt", "Water", "Oxygen", "Sugar"],
+      "answer": "Water",
+      "explanation": "H2O is the chemical formula for water.",
+      "hint": "Covers most of Earth's surface.",
+      "level": 2
+    },
+    {
+      "id": "sci_8",
+      "question": "What organ pumps blood through the body?",
+      "type": "multiple",
+      "options": ["Lungs", "Heart", "Brain", "Liver"],
+      "answer": "Heart",
+      "explanation": "The heart circulates blood through the body.",
+      "hint": "Beats in your chest.",
+      "level": 2
+    },
+    {
+      "id": "sci_9",
+      "question": "Largest planet?",
+      "type": "text",
+      "answer": "Jupiter",
+      "explanation": "Jupiter is the biggest planet in our solar system.",
+      "hint": "A gas giant.",
+      "level": 2
+    },
+    {
+      "id": "sci_10",
+      "question": "Liquid in a thermometer?",
+      "type": "text",
+      "answer": "Mercury",
+      "explanation": "Many thermometers traditionally used liquid mercury.",
+      "hint": "A metal that is liquid.",
+      "level": 2
+    },
+    {
+      "id": "sci_11",
+      "question": "Earth orbits around the sun.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Earth revolves around the sun once each year.",
+      "hint": "Heliocentric model.",
+      "level": 2
+    },
+    {
+      "id": "sci_12",
+      "question": "Sound can travel in space vacuum.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Sound needs a material medium like air or water.",
+      "hint": "Space is silent.",
+      "level": 2
+    },
+
+    {
+      "id": "sci_13",
+      "question": "What part of the plant makes food?",
+      "type": "multiple",
+      "options": ["Roots", "Leaves", "Stem", "Flowers"],
+      "answer": "Leaves",
+      "explanation": "Photosynthesis happens mainly in leaves.",
+      "hint": "They are green and flat.",
+      "level": 3
+    },
+    {
+      "id": "sci_14",
+      "question": "Which state of matter has a fixed shape and volume?",
+      "type": "multiple",
+      "options": ["Solid", "Liquid", "Gas", "Plasma"],
+      "answer": "Solid",
+      "explanation": "Solids have fixed shape and volume.",
+      "hint": "Ice is one.",
+      "level": 3
+    },
+    {
+      "id": "sci_15",
+      "question": "Energy from the sun?",
+      "type": "text",
+      "answer": "Solar",
+      "explanation": "Solar energy is energy from the sun's radiation.",
+      "hint": "Used by solar panels.",
+      "level": 3
+    },
+    {
+      "id": "sci_16",
+      "question": "Study of living things?",
+      "type": "text",
+      "answer": "Biology",
+      "explanation": "Biology is the branch of science about life.",
+      "hint": "Starts with 'Bio'.",
+      "level": 3
+    },
+    {
+      "id": "sci_17",
+      "question": "Plants release oxygen during photosynthesis.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Photosynthesis uses CO2 and releases oxygen.",
+      "hint": "Good for our lungs.",
+      "level": 3
+    },
+    {
+      "id": "sci_18",
+      "question": "Metals are usually poor conductors of electricity.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Metals generally conduct electricity well.",
+      "hint": "Think of wires.",
+      "level": 3
+    },
+
+    {
+      "id": "sci_19",
+      "question": "What gas do plants mainly absorb from air?",
+      "type": "multiple",
+      "options": ["Oxygen", "Helium", "Carbon dioxide", "Neon"],
+      "answer": "Carbon dioxide",
+      "explanation": "Plants take in CO2 for photosynthesis.",
+      "hint": "We exhale it.",
+      "level": 4
+    },
+    {
+      "id": "sci_20",
+      "question": "Which organ is known as the brain of the computer?",
+      "type": "multiple",
+      "options": ["RAM", "CPU", "Monitor", "Mouse"],
+      "answer": "CPU",
+      "explanation": "The CPU performs most processing inside a computer.",
+      "hint": "Central unit.",
+      "level": 4
+    },
+    {
+      "id": "sci_21",
+      "question": "Smallest unit of life?",
+      "type": "text",
+      "answer": "Cell",
+      "explanation": "Cells are the basic units of living organisms.",
+      "hint": "Your body has many of them.",
+      "level": 4
+    },
+    {
+      "id": "sci_22",
+      "question": "Change from liquid to gas?",
+      "type": "text",
+      "answer": "Evaporation",
+      "explanation": "Evaporation is when liquid becomes vapor.",
+      "hint": "Puddles drying.",
+      "level": 4
+    },
+    {
+      "id": "sci_23",
+      "question": "Friction can slow moving objects.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Friction opposes motion between surfaces.",
+      "hint": "Think of brakes.",
+      "level": 4
+    },
+    {
+      "id": "sci_24",
+      "question": "All microbes cause disease.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Many microbes are harmless or helpful.",
+      "hint": "Gut bacteria help us.",
+      "level": 4
+    },
+
+    {
+      "id": "sci_25",
+      "question": "What part of the eye controls how much light enters?",
+      "type": "multiple",
+      "options": ["Retina", "Lens", "Pupil", "Cornea"],
+      "answer": "Pupil",
+      "explanation": "The pupil changes size to control light entry.",
+      "hint": "Black circle in the eye.",
+      "level": 5
+    },
+    {
+      "id": "sci_26",
+      "question": "What do we call animals that only eat plants?",
+      "type": "multiple",
+      "options": ["Carnivores", "Omnivores", "Herbivores", "Scavengers"],
+      "answer": "Herbivores",
+      "explanation": "Herbivores feed mainly on plants.",
+      "hint": "Cows and deer are this.",
+      "level": 5
+    },
+    {
+      "id": "sci_27",
+      "question": "Unit of electric current?",
+      "type": "text",
+      "answer": "Ampere",
+      "explanation": "Current is measured in amperes (amps).",
+      "hint": "Often shortened to amp.",
+      "level": 5
+    },
+    {
+      "id": "sci_28",
+      "question": "Process plants use to make food?",
+      "type": "text",
+      "answer": "Photosynthesis",
+      "explanation": "Photosynthesis converts light, CO2 and water into sugar.",
+      "hint": "Starts with Photo-.",
+      "level": 5
+    },
+    {
+      "id": "sci_29",
+      "question": "Heat moves from hot objects to colder ones.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Heat naturally flows from warmer to cooler bodies.",
+      "hint": "Hold an ice cube.",
+      "level": 5
+    },
+    {
+      "id": "sci_30",
+      "question": "A vacuum has a lot of air inside.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "A perfect vacuum has no matter, including air.",
+      "hint": "Opposite of full.",
+      "level": 5
+    },
+
+    {
+      "id": "sci_31",
+      "question": "Which gas is most of Earth's air?",
+      "type": "multiple",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"],
+      "answer": "Nitrogen",
+      "explanation": "Nitrogen makes up about 78% of the atmosphere.",
+      "hint": "Starts with N.",
+      "level": 6
+    },
+    {
+      "id": "sci_32",
+      "question": "Which blood cells fight infections?",
+      "type": "multiple",
+      "options": ["Red", "White", "Platelets", "Plasma"],
+      "answer": "White",
+      "explanation": "White blood cells help defend against disease.",
+      "hint": "Color in their name.",
+      "level": 6
+    },
+    {
+      "id": "sci_33",
+      "question": "Speed of light symbol?",
+      "type": "text",
+      "answer": "c",
+      "explanation": "In physics, c is the symbol for light speed in vacuum.",
+      "hint": "A single letter.",
+      "level": 6
+    },
+    {
+      "id": "sci_34",
+      "question": "Measure of how hot or cold something is?",
+      "type": "text",
+      "answer": "Temperature",
+      "explanation": "Temperature measures average kinetic energy of particles.",
+      "hint": "Read by a thermometer.",
+      "level": 6
+    },
+    {
+      "id": "sci_35",
+      "question": "Enzymes speed up chemical reactions in cells.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Enzymes act as biological catalysts.",
+      "hint": "They lower activation energy.",
+      "level": 6
+    },
+    {
+      "id": "sci_36",
+      "question": "DNA is found only in animals, not plants.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "All living cells, plant or animal, contain DNA.",
+      "hint": "Genes are universal.",
+      "level": 6
+    },
+
+    {
+      "id": "sci_37",
+      "question": "Which planet has the most moons? (known) ",
+      "type": "multiple",
+      "options": ["Mercury", "Earth", "Jupiter", "Mars"],
+      "answer": "Jupiter",
+      "explanation": "Jupiter has many known moons, more than Earth.",
+      "hint": "Largest gas giant.",
+      "level": 7
+    },
+    {
+      "id": "sci_38",
+      "question": "Which organ filters blood in the body?",
+      "type": "multiple",
+      "options": ["Heart", "Lungs", "Kidneys", "Stomach"],
+      "answer": "Kidneys",
+      "explanation": "Kidneys remove waste from the blood.",
+      "hint": "You have two of them.",
+      "level": 7
+    },
+    {
+      "id": "sci_39",
+      "question": "Study of earthquakes?",
+      "type": "text",
+      "answer": "Seismology",
+      "explanation": "Seismology is the science of earthquakes.",
+      "hint": "Starts with Seis.",
+      "level": 7
+    },
+    {
+      "id": "sci_40",
+      "question": "Process where water vapor becomes liquid?",
+      "type": "text",
+      "answer": "Condensation",
+      "explanation": "Condensation forms clouds and dew.",
+      "hint": "Opposite of evaporation.",
+      "level": 7
+    },
+    {
+      "id": "sci_41",
+      "question": "Electric charge can be positive or negative.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Two basic types of charge exist: positive and negative.",
+      "hint": "Think of protons and electrons.",
+      "level": 7
+    },
+    {
+      "id": "sci_42",
+      "question": "All metals are magnetic.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Only some metals like iron are strongly magnetic.",
+      "hint": "Gold is not.",
+      "level": 7
+    },
+
+    {
+      "id": "sci_43",
+      "question": "Which scientist proposed the three laws of motion?",
+      "type": "multiple",
+      "options": ["Einstein", "Newton", "Galileo", "Tesla"],
+      "answer": "Newton",
+      "explanation": "Isaac Newton described three basic laws of motion.",
+      "hint": "Famous apple story.",
+      "level": 8
+    },
+    {
+      "id": "sci_44",
+      "question": "Which part of a cell contains genetic material?",
+      "type": "multiple",
+      "options": ["Cytoplasm", "Nucleus", "Membrane", "Wall"],
+      "answer": "Nucleus",
+      "explanation": "In eukaryotic cells, DNA is mainly in the nucleus.",
+      "hint": "Control center.",
+      "level": 8
+    },
+    {
+      "id": "sci_45",
+      "question": "Smallest unit of an element?",
+      "type": "text",
+      "answer": "Atom",
+      "explanation": "An atom is the basic unit of an element.",
+      "hint": "Building block of matter.",
+      "level": 8
+    },
+    {
+      "id": "sci_46",
+      "question": "Opposite charges do what?",
+      "type": "text",
+      "answer": "Attract",
+      "explanation": "Opposite electric charges attract each other.",
+      "hint": "Like magnets.",
+      "level": 8
+    },
+    {
+      "id": "sci_47",
+      "question": "Viruses can cause disease in humans.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Many illnesses, like flu, are viral.",
+      "hint": "Think of colds and flu.",
+      "level": 8
+    },
+    {
+      "id": "sci_48",
+      "question": "Light travels slower than sound in air.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Light travels much faster than sound.",
+      "hint": "You see lightning before thunder.",
+      "level": 8
+    },
+
+    {
+      "id": "sci_49",
+      "question": "Which gas protects us from most UV radiation?",
+      "type": "multiple",
+      "options": ["Ozone", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+      "answer": "Ozone",
+      "explanation": "The ozone layer absorbs much UV from the sun.",
+      "hint": "O3 in the stratosphere.",
+      "level": 9
+    },
+    {
+      "id": "sci_50",
+      "question": "Which particle has a negative charge?",
+      "type": "multiple",
+      "options": ["Proton", "Neutron", "Electron", "Ion"],
+      "answer": "Electron",
+      "explanation": "Electrons carry negative electric charge.",
+      "hint": "Orbits the nucleus.",
+      "level": 9
+    },
+    {
+      "id": "sci_51",
+      "question": "Energy of motion?",
+      "type": "text",
+      "answer": "Kinetic",
+      "explanation": "Kinetic energy is energy of moving objects.",
+      "hint": "Opposite of potential.",
+      "level": 9
+    },
+    {
+      "id": "sci_52",
+      "question": "Organelles called the powerhouse of the cell?",
+      "type": "text",
+      "answer": "Mitochondria",
+      "explanation": "Mitochondria produce most ATP in cells.",
+      "hint": "Name starts with Mito.",
+      "level": 9
+    },
+    {
+      "id": "sci_53",
+      "question": "Earth's axis is tilted relative to its orbit.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "A tilt of about 23.5° causes seasons.",
+      "hint": "Not straight up.",
+      "level": 9
+    },
+    {
+      "id": "sci_54",
+      "question": "All bacteria are harmful to humans.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Many bacteria are harmless or beneficial.",
+      "hint": "Gut flora help digestion.",
+      "level": 9
+    },
+
+    {
+      "id": "sci_55",
+      "question": "Which scientist developed the theory of relativity?",
+      "type": "multiple",
+      "options": ["Newton", "Einstein", "Darwin", "Bohr"],
+      "answer": "Einstein",
+      "explanation": "Albert Einstein proposed special and general relativity.",
+      "hint": "First name Albert.",
+      "level": 10
+    },
+    {
+      "id": "sci_56",
+      "question": "Which vitamin helps blood clotting?",
+      "type": "multiple",
+      "options": ["Vitamin A", "Vitamin C", "Vitamin K", "Vitamin D"],
+      "answer": "Vitamin K",
+      "explanation": "Vitamin K is important for blood clotting.",
+      "hint": "Letter near the end.",
+      "level": 10
+    },
+    {
+      "id": "sci_57",
+      "question": "Study of fossils?",
+      "type": "text",
+      "answer": "Paleontology",
+      "explanation": "Paleontology examines ancient life via fossils.",
+      "hint": "Starts with Paleo.",
+      "level": 10
+    },
+    {
+      "id": "sci_58",
+      "question": "Change of solid directly to gas?",
+      "type": "text",
+      "answer": "Sublimation",
+      "explanation": "Dry ice shows sublimation.",
+      "hint": "No liquid phase.",
+      "level": 10
+    },
+    {
+      "id": "sci_59",
+      "question": "A light-year is a unit of distance.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "It is how far light travels in one year.",
+      "hint": "Not a unit of time.",
+      "level": 10
+    },
+    {
+      "id": "sci_60",
+      "question": "The ozone hole is over the North Pole only.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "The best-known thinning occurs over Antarctica.",
+      "hint": "Think south pole.",
+      "level": 10
+    },
+
+    {
+      "id": "sci_61",
+      "question": "Which bond holds water molecules together in liquid?",
+      "type": "multiple",
+      "options": ["Ionic", "Covalent", "Hydrogen", "Metallic"],
+      "answer": "Hydrogen",
+      "explanation": "Hydrogen bonds link neighboring water molecules.",
+      "hint": "Named after the lightest element.",
+      "level": 11
+    },
+    {
+      "id": "sci_62",
+      "question": "Which part of the brain controls balance?",
+      "type": "multiple",
+      "options": ["Cerebrum", "Cerebellum", "Medulla", "Thalamus"],
+      "answer": "Cerebellum",
+      "explanation": "The cerebellum helps maintain posture and balance.",
+      "hint": "Name starts with Cereb- too.",
+      "level": 11
+    },
+    {
+      "id": "sci_63",
+      "question": "Fluid part of blood?",
+      "type": "text",
+      "answer": "Plasma",
+      "explanation": "Plasma is the liquid portion of blood.",
+      "hint": "Carries cells.",
+      "level": 11
+    },
+    {
+      "id": "sci_64",
+      "question": "Outer energy shell electrons are called what?",
+      "type": "text",
+      "answer": "Valence",
+      "explanation": "Valence electrons determine chemical bonding.",
+      "hint": "Same word as bond capacity.",
+      "level": 11
+    },
+    {
+      "id": "sci_65",
+      "question": "Greenhouse gases help warm Earth's surface.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "They trap some outgoing infrared radiation.",
+      "hint": "CO2 is one.",
+      "level": 11
+    },
+    {
+      "id": "sci_66",
+      "question": "All radiation is harmful at any level.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Low natural background radiation is normal.",
+      "hint": "Dose matters.",
+      "level": 11
+    },
+
+    {
+      "id": "sci_67",
+      "question": "Which scientist proposed natural selection?",
+      "type": "multiple",
+      "options": ["Darwin", "Mendel", "Pasteur", "Hubble"],
+      "answer": "Darwin",
+      "explanation": "Charles Darwin described evolution by natural selection.",
+      "hint": "Wrote 'Origin of Species'.",
+      "level": 12
+    },
+    {
+      "id": "sci_68",
+      "question": "Which blood type is the universal donor?",
+      "type": "multiple",
+      "options": ["A+", "B+", "AB+", "O-"],
+      "answer": "O-",
+      "explanation": "Type O negative can donate to most other types.",
+      "hint": "Letter O with minus sign.",
+      "level": 12
+    },
+    {
+      "id": "sci_69",
+      "question": "Study of weather?",
+      "type": "text",
+      "answer": "Meteorology",
+      "explanation": "Meteorology focuses on weather and climate.",
+      "hint": "Used in forecasts.",
+      "level": 12
+    },
+    {
+      "id": "sci_70",
+      "question": "Organ that produces insulin?",
+      "type": "text",
+      "answer": "Pancreas",
+      "explanation": "The pancreas releases insulin to control blood sugar.",
+      "hint": "Gland near the stomach.",
+      "level": 12
+    },
+    {
+      "id": "sci_71",
+      "question": "Continental plates move a few cm per year.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Plate tectonics shifts continents slowly.",
+      "hint": "They are not fixed.",
+      "level": 12
+    },
+    {
+      "id": "sci_72",
+      "question": "Vaccines treat diseases after you get sick.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Vaccines mainly prevent infection by priming immunity.",
+      "hint": "They are preventive.",
+      "level": 12
+    },
+
+    {
+      "id": "sci_73",
+      "question": "Which branch of physics studies heat and work?",
+      "type": "multiple",
+      "options": ["Optics", "Thermodynamics", "Mechanics", "Nuclear"],
+      "answer": "Thermodynamics",
+      "explanation": "Thermodynamics deals with heat, work, and energy.",
+      "hint": "Starts with Thermo-.",
+      "level": 13
+    },
+    {
+      "id": "sci_74",
+      "question": "Which scientist studied pea plants and heredity?",
+      "type": "multiple",
+      "options": ["Mendel", "Curie", "Fleming", "Faraday"],
+      "answer": "Mendel",
+      "explanation": "Gregor Mendel discovered basic genetic laws.",
+      "hint": "A monk in a garden.",
+      "level": 13
+    },
+    {
+      "id": "sci_75",
+      "question": "Change of gene frequency over time?",
+      "type": "text",
+      "answer": "Evolution",
+      "explanation": "Evolution describes change in populations over generations.",
+      "hint": "Central idea in biology.",
+      "level": 13
+    },
+    {
+      "id": "sci_76",
+      "question": "Region around a magnet where force acts?",
+      "type": "text",
+      "answer": "Field",
+      "explanation": "A magnetic field surrounds magnets.",
+      "hint": "Same word as a farm area.",
+      "level": 13
+    },
+    {
+      "id": "sci_77",
+      "question": "Covalent bonds share electron pairs between atoms.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "In covalent bonding, electrons are shared.",
+      "hint": "Contrast with ionic.",
+      "level": 13
+    },
+    {
+      "id": "sci_78",
+      "question": "The Doppler effect is about changes in light color only.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "It applies to any wave, including sound.",
+      "hint": "Think of sirens changing pitch.",
+      "level": 13
+    },
+
+    {
+      "id": "sci_79",
+      "question": "Which element has chemical symbol Fe?",
+      "type": "multiple",
+      "options": ["Fluorine", "Iron", "Tin", "Lead"],
+      "answer": "Iron",
+      "explanation": "Fe comes from the Latin word for iron.",
+      "hint": "Used to make steel.",
+      "level": 14
+    },
+    {
+      "id": "sci_80",
+      "question": "Which part of the cell is a rigid outer layer in plants?",
+      "type": "multiple",
+      "options": ["Membrane", "Wall", "Nucleus", "Vacuole"],
+      "answer": "Wall",
+      "explanation": "Plant cells have a cellulose cell wall.",
+      "hint": "Outside the membrane.",
+      "level": 14
+    },
+    {
+      "id": "sci_81",
+      "question": "Study of the universe beyond Earth?",
+      "type": "text",
+      "answer": "Astronomy",
+      "explanation": "Astronomy looks at stars, galaxies and space.",
+      "hint": "Different from astrology.",
+      "level": 14
+    },
+    {
+      "id": "sci_82",
+      "question": "Process by which plants lose water through leaves?",
+      "type": "text",
+      "answer": "Transpiration",
+      "explanation": "Transpiration moves water from roots to air.",
+      "hint": "Starts with Trans-.",
+      "level": 14
+    },
+    {
+      "id": "sci_83",
+      "question": "Radio waves have longer wavelength than X-rays.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Radio waves sit at the long-wavelength end of the EM spectrum.",
+      "hint": "Opposite ends of spectrum.",
+      "level": 14
+    },
+    {
+      "id": "sci_84",
+      "question": "Conductors strongly resist the flow of electric charge.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Insulators resist current; conductors let it flow.",
+      "hint": "Copper wire is a conductor.",
+      "level": 14
+    },
+
+    {
+      "id": "sci_85",
+      "question": "Which organelle in plants contains chlorophyll?",
+      "type": "multiple",
+      "options": ["Mitochondria", "Chloroplast", "Nucleus", "Ribosome"],
+      "answer": "Chloroplast",
+      "explanation": "Chloroplasts capture light for photosynthesis.",
+      "hint": "Gives leaves green color.",
+      "level": 15
+    },
+    {
+      "id": "sci_86",
+      "question": "Which scientist is linked with radioactivity research?",
+      "type": "multiple",
+      "options": ["Curie", "Darwin", "Kepler", "Ohm"],
+      "answer": "Curie",
+      "explanation": "Marie Curie studied radioactive elements.",
+      "hint": "First name Marie.",
+      "level": 15
+    },
+    {
+      "id": "sci_87",
+      "question": "Particles in the nucleus?",
+      "type": "text",
+      "answer": "Nucleons",
+      "explanation": "Protons and neutrons are called nucleons.",
+      "hint": "Word from nucleus.",
+      "level": 15
+    },
+    {
+      "id": "sci_88",
+      "question": "Process where molecules move from high to low concentration?",
+      "type": "text",
+      "answer": "Diffusion",
+      "explanation": "Diffusion spreads particles out evenly.",
+      "hint": "Smell of perfume spreading.",
+      "level": 15
+    },
+    {
+      "id": "sci_89",
+      "question": "Entropy in a closed system tends to increase over time.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "This is a form of the second law of thermodynamics.",
+      "hint": "Disorder grows.",
+      "level": 15
+    },
+    {
+      "id": "sci_90",
+      "question": "All mutations are harmful to organisms.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Some mutations are neutral or even beneficial.",
+      "hint": "Variation can help evolution.",
+      "level": 15
+    },
+
+    {
+      "id": "sci_91",
+      "question": "Which model describes electrons in probability clouds?",
+      "type": "multiple",
+      "options": ["Bohr", "Quantum", "Plum pudding", "Rutherford"],
+      "answer": "Quantum",
+      "explanation": "Quantum models use orbitals, not fixed orbits.",
+      "hint": "Modern atomic model.",
+      "level": 16
+    },
+    {
+      "id": "sci_92",
+      "question": "Which law states that pressure and volume of a gas are inversely related at constant temperature?",
+      "type": "multiple",
+      "options": ["Boyle", "Ohm", "Hooke", "Hubble"],
+      "answer": "Boyle",
+      "explanation": "Boyle's law links gas pressure and volume.",
+      "hint": "Named after Robert.",
+      "level": 16
+    },
+    {
+      "id": "sci_93",
+      "question": "Weak nuclear force mainly causes what process?",
+      "type": "text",
+      "answer": "Decay",
+      "explanation": "The weak force is involved in beta decay.",
+      "hint": "Radioactive ______.",
+      "level": 16
+    },
+    {
+      "id": "sci_94",
+      "question": "Substance that speeds a reaction without being used up?",
+      "type": "text",
+      "answer": "Catalyst",
+      "explanation": "Catalysts lower activation energy.",
+      "hint": "Enzymes act as this.",
+      "level": 16
+    },
+    {
+      "id": "sci_95",
+      "question": "Superconductors can have zero electrical resistance below a critical temperature.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Below Tc, resistance drops to near zero.",
+      "hint": "Used in strong magnets.",
+      "level": 16
+    },
+    {
+      "id": "sci_96",
+      "question": "Heisenberg's principle says we can know position and momentum exactly at once.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Uncertainty principle limits simultaneous precision.",
+      "hint": "There is always some uncertainty.",
+      "level": 16
+    },
+
+    {
+      "id": "sci_97",
+      "question": "Which theory describes gravity as curvature of spacetime?",
+      "type": "multiple",
+      "options": ["Special relativity", "General relativity", "Quantum theory", "Classical"],
+      "answer": "General relativity",
+      "explanation": "Einstein's general relativity models gravity via curved spacetime.",
+      "hint": "The more advanced relativity.",
+      "level": 17
+    },
+    {
+      "id": "sci_98",
+      "question": "Which scientist is linked with the uncertainty principle?",
+      "type": "multiple",
+      "options": ["Planck", "Heisenberg", "Bohr", "Dirac"],
+      "answer": "Heisenberg",
+      "explanation": "Werner Heisenberg stated the uncertainty principle.",
+      "hint": "His name starts with H.",
+      "level": 17
+    },
+    {
+      "id": "sci_99",
+      "question": "Galaxy type with flat disk and spiral arms?",
+      "type": "text",
+      "answer": "Spiral",
+      "explanation": "The Milky Way is a spiral galaxy.",
+      "hint": "Our galaxy's shape.",
+      "level": 17
+    },
+    {
+      "id": "sci_100",
+      "question": "Wave that needs no medium to travel?",
+      "type": "text",
+      "answer": "Light",
+      "explanation": "Electromagnetic waves like light can move through vacuum.",
+      "hint": "Opposite of sound.",
+      "level": 17
+    },
+    {
+      "id": "sci_101",
+      "question": "Quantum entanglement links particles over distance in one state.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Entangled particles share correlated states.",
+      "hint": "Einstein called it spooky.",
+      "level": 17
+    },
+    {
+      "id": "sci_102",
+      "question": "Dark matter has been directly seen with telescopes.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Dark matter is inferred from gravity, not seen directly.",
+      "hint": "We detect its pull, not its light.",
+      "level": 17
+    }
+  ],
+  "politics": [
+    {
+      "id": "pol_1",
+      "question": "What is the main law of a country called?",
+      "type": "multiple",
+      "options": ["Contract", "Constitution", "Treaty", "Decree"],
+      "answer": "Constitution",
+      "explanation": "A constitution sets the basic rules and principles of a state.",
+      "hint": "Supreme law of the land.",
+      "level": 1
+    },
+    {
+      "id": "pol_2",
+      "question": "What do we call a vote on who should lead?",
+      "type": "multiple",
+      "options": ["Tax", "Election", "Embargo", "Treaty"],
+      "answer": "Election",
+      "explanation": "In an election, people choose leaders or make decisions by voting.",
+      "hint": "Happens on voting day.",
+      "level": 1
+    },
+    {
+      "id": "pol_3",
+      "question": "Head of a city? (mayor or ___)",
+      "type": "text",
+      "answer": "Mayor",
+      "explanation": "A mayor is the elected head of a city or town.",
+      "hint": "Rhymes with 'player'.",
+      "level": 1
+    },
+    {
+      "id": "pol_4",
+      "question": "Group of people who make laws?",
+      "type": "text",
+      "answer": "Parliament",
+      "explanation": "A parliament is a law‑making assembly in many countries.",
+      "hint": "Often split into two houses.",
+      "level": 1
+    },
+    {
+      "id": "pol_5",
+      "question": "Democracy allows citizens to choose their leaders.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "In democracies, leaders are chosen by voting.",
+      "hint": "People have a say.",
+      "level": 1
+    },
+    {
+      "id": "pol_6",
+      "question": "A dictator is always elected in free and fair votes.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Dictators usually rule without free elections.",
+      "hint": "Power is often taken or kept by force.",
+      "level": 1
+    },
+
+    {
+      "id": "pol_7",
+      "question": "What do we call the right to vote?",
+      "type": "multiple",
+      "options": ["Census", "Suffrage", "Tariff", "Embargo"],
+      "answer": "Suffrage",
+      "explanation": "Suffrage means the right to vote in elections.",
+      "hint": "Women's ____ movements.",
+      "level": 2
+    },
+    {
+      "id": "pol_8",
+      "question": "What is a written agreement between countries called?",
+      "type": "multiple",
+      "options": ["Treaty", "Budget", "Ballot", "Census"],
+      "answer": "Treaty",
+      "explanation": "Treaties are formal agreements in international law.",
+      "hint": "Signed by states.",
+      "level": 2
+    },
+    {
+      "id": "pol_9",
+      "question": "Leader of a country with a king?",
+      "type": "text",
+      "answer": "Monarch",
+      "explanation": "A monarch is a king or queen.",
+      "hint": "Word also used for butterflies.",
+      "level": 2
+    },
+    {
+      "id": "pol_10",
+      "question": "Upper house of UK Parliament?",
+      "type": "text",
+      "answer": "Lords",
+      "explanation": "The House of Lords is the upper chamber.",
+      "hint": "Paired with Commons.",
+      "level": 2
+    },
+    {
+      "id": "pol_11",
+      "question": "A constitution can limit a leader's powers.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Constitutions often define and restrict government powers.",
+      "hint": "Rule of law.",
+      "level": 2
+    },
+    {
+      "id": "pol_12",
+      "question": "In a one‑party state, many parties compete equally.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "In one‑party systems, only one party holds power.",
+      "hint": "The name says it.",
+      "level": 2
+    },
+
+    {
+      "id": "pol_13",
+      "question": "What do we call the group that runs a country day to day?",
+      "type": "multiple",
+      "options": ["Opposition", "Cabinet", "Electorate", "Union"],
+      "answer": "Cabinet",
+      "explanation": "A cabinet is a group of top ministers or secretaries.",
+      "hint": "Advises the head of government.",
+      "level": 3
+    },
+    {
+      "id": "pol_14",
+      "question": "What is a system with a king but also an elected parliament called?",
+      "type": "multiple",
+      "options": ["Absolute", "Constitutional", "Military", "Theocracy"],
+      "answer": "Constitutional",
+      "explanation": "A constitutional monarchy limits the monarch's powers by law.",
+      "hint": "Common in some European states.",
+      "level": 3
+    },
+    {
+      "id": "pol_15",
+      "question": "Document listing basic rights of people?",
+      "type": "text",
+      "answer": "Charter",
+      "explanation": "A charter can set out rights and freedoms.",
+      "hint": "Also used for founding documents.",
+      "level": 3
+    },
+    {
+      "id": "pol_16",
+      "question": "Head of government in many parliaments?",
+      "type": "text",
+      "answer": "Premier",
+      "explanation": "A prime minister or premier leads the government.",
+      "hint": "Another word for PM.",
+      "level": 3
+    },
+    {
+      "id": "pol_17",
+      "question": "The rule of law means leaders must also follow the law.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "No one is above the law in a rule‑of‑law system.",
+      "hint": "Applies to all citizens.",
+      "level": 3
+    },
+    {
+      "id": "pol_18",
+      "question": "Censorship always increases freedom of speech.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Censorship restricts what can be said or published.",
+      "hint": "Opposite of open debate.",
+      "level": 3
+    },
+
+    {
+      "id": "pol_19",
+      "question": "What is a basic unit of voting called?",
+      "type": "multiple",
+      "options": ["Seat", "Ballot", "Mandate", "Motion"],
+      "answer": "Ballot",
+      "explanation": "A ballot is a piece of paper or record used to vote.",
+      "hint": "You put it in a box.",
+      "level": 4
+    },
+    {
+      "id": "pol_20",
+      "question": "What is a formal decision voted on in a parliament called?",
+      "type": "multiple",
+      "options": ["Motion", "Budget", "Embargo", "Treaty"],
+      "answer": "Motion",
+      "explanation": "A motion is a proposal put forward for debate and vote.",
+      "hint": "Members move it.",
+      "level": 4
+    },
+    {
+      "id": "pol_21",
+      "question": "Elected law‑maker in many systems?",
+      "type": "text",
+      "answer": "Deputy",
+      "explanation": "Members of some parliaments are called deputies.",
+      "hint": "Also a word for assistant.",
+      "level": 4
+    },
+    {
+      "id": "pol_22",
+      "question": "Body that chooses a president in some systems?",
+      "type": "text",
+      "answer": "College",
+      "explanation": "An electoral college may formally elect a president.",
+      "hint": "Name suggests a group.",
+      "level": 4
+    },
+    {
+      "id": "pol_23",
+      "question": "A coalition government includes more than one party.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Coalitions share power among several parties.",
+      "hint": "They form after close elections.",
+      "level": 4
+    },
+    {
+      "id": "pol_24",
+      "question": "An absolute monarchy always shares power with a parliament.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "In absolute monarchies, the ruler can hold almost all power.",
+      "hint": "Opposite of limited.",
+      "level": 4
+    },
+
+    {
+      "id": "pol_25",
+      "question": "What do we call dividing power into branches?",
+      "type": "multiple",
+      "options": ["Centralism", "Separation", "Unitarism", "Absolutism"],
+      "answer": "Separation",
+      "explanation": "Separation of powers splits authority into branches.",
+      "hint": "Often three branches.",
+      "level": 5
+    },
+    {
+      "id": "pol_26",
+      "question": "What is a smaller area inside a country used for elections called?",
+      "type": "multiple",
+      "options": ["District", "Embassy", "Union", "Summit"],
+      "answer": "District",
+      "explanation": "Electoral districts send representatives to a legislature.",
+      "hint": "Also called a riding.",
+      "level": 5
+    },
+    {
+      "id": "pol_27",
+      "question": "Written record of a law?",
+      "type": "text",
+      "answer": "Statute",
+      "explanation": "Statutes are laws passed by legislatures.",
+      "hint": "Not the same as status.",
+      "level": 5
+    },
+    {
+      "id": "pol_28",
+      "question": "Person who represents a country abroad?",
+      "type": "text",
+      "answer": "Envoy",
+      "explanation": "An envoy or ambassador speaks for their state.",
+      "hint": "Works in embassies.",
+      "level": 5
+    },
+    {
+      "id": "pol_29",
+      "question": "Checks and balances help stop any branch from getting too strong.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Each branch can limit the others.",
+      "hint": "A core idea in many constitutions.",
+      "level": 5
+    },
+    {
+      "id": "pol_30",
+      "question": "Gerrymandering makes election districts more fair and neutral.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Gerrymandering draws districts to favor one side.",
+      "hint": "Used to tilt results.",
+      "level": 5
+    },
+
+    {
+      "id": "pol_31",
+      "question": "What do we call the group of people who vote in an area?",
+      "type": "multiple",
+      "options": ["Electorate", "Cabinet", "Caucus", "Senate"],
+      "answer": "Electorate",
+      "explanation": "The electorate is all eligible voters in a district.",
+      "hint": "Listed on voter rolls.",
+      "level": 6
+    },
+    {
+      "id": "pol_32",
+      "question": "What is a meeting of party members to choose a leader called?",
+      "type": "multiple",
+      "options": ["Summit", "Caucus", "Embargo", "Plebiscite"],
+      "answer": "Caucus",
+      "explanation": "A caucus gathers party members to decide policy or candidates.",
+      "hint": "Common term in some primaries.",
+      "level": 6
+    },
+    {
+      "id": "pol_33",
+      "question": "Court that checks if laws fit the constitution?",
+      "type": "text",
+      "answer": "High court",
+      "explanation": "A supreme or high court reviews constitutionality.",
+      "hint": "Top level of judges.",
+      "level": 6
+    },
+    {
+      "id": "pol_34",
+      "question": "Basic rights often listed in a bill of what?",
+      "type": "text",
+      "answer": "Rights",
+      "explanation": "A bill of rights names key liberties.",
+      "hint": "Paired with duties.",
+      "level": 6
+    },
+    {
+      "id": "pol_35",
+      "question": "Federal systems share power between central and regional governments.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "In federations, states or provinces keep some powers.",
+      "hint": "Example: some large countries.",
+      "level": 6
+    },
+    {
+      "id": "pol_36",
+      "question": "A unitary state always splits power equally among many regions.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Unitary systems keep most power at the center.",
+      "hint": "Opposite trend to federal.",
+      "level": 6
+    },
+
+    {
+      "id": "pol_37",
+      "question": "What is a direct vote by citizens on a single issue called?",
+      "type": "multiple",
+      "options": ["Referendum", "Budget", "Summit", "Sanction"],
+      "answer": "Referendum",
+      "explanation": "A referendum lets the electorate decide a question directly.",
+      "hint": "Used for big questions.",
+      "level": 7
+    },
+    {
+      "id": "pol_38",
+      "question": "What is a formal punishment placed on trade called?",
+      "type": "multiple",
+      "options": ["Tariff", "Sanction", "Lobby", "Caucus"],
+      "answer": "Sanction",
+      "explanation": "Sanctions can limit trade or finance to pressure states.",
+      "hint": "Often used in foreign policy.",
+      "level": 7
+    },
+    {
+      "id": "pol_39",
+      "question": "Elected leader of a city council?",
+      "type": "text",
+      "answer": "Speaker",
+      "explanation": "A speaker chairs many legislative bodies.",
+      "hint": "Also title in parliaments.",
+      "level": 7
+    },
+    {
+      "id": "pol_40",
+      "question": "Group that writes a draft law?",
+      "type": "text",
+      "answer": "Committee",
+      "explanation": "Committees study issues and draft bills.",
+      "hint": "Smaller than full chamber.",
+      "level": 7
+    },
+    {
+      "id": "pol_41",
+      "question": "Lobbying means trying to influence decisions of officials.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Lobbyists present arguments to lawmakers.",
+      "hint": "Often done by interest groups.",
+      "level": 7
+    },
+    {
+      "id": "pol_42",
+      "question": "An amnesty always increases the punishment for a crime.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Amnesties forgive or reduce penalties.",
+      "hint": "Opposite of harsher rules.",
+      "level": 7
+    },
+
+    {
+      "id": "pol_43",
+      "question": "What is the group of countries that work together at the UN called?",
+      "type": "multiple",
+      "options": ["Union", "Assembly", "Council", "Bloc"],
+      "answer": "Assembly",
+      "explanation": "The UN General Assembly includes all member states.",
+      "hint": "Biggest meeting hall.",
+      "level": 8
+    },
+    {
+      "id": "pol_44",
+      "question": "What is a smaller group with veto power at the UN called?",
+      "type": "multiple",
+      "options": ["Council", "Summit", "Caucus", "Court"],
+      "answer": "Council",
+      "explanation": "The UN Security Council has special powers.",
+      "hint": "Handles peace and security.",
+      "level": 8
+    },
+    {
+      "id": "pol_45",
+      "question": "First article often sets up the what?",
+      "type": "text",
+      "answer": "Branch",
+      "explanation": "Constitutions usually start by defining a main branch.",
+      "hint": "Legislative or executive, for example.",
+      "level": 8
+    },
+    {
+      "id": "pol_46",
+      "question": "Set of core ideas a party supports?",
+      "type": "text",
+      "answer": "Platform",
+      "explanation": "A party platform lists its main positions.",
+      "hint": "Shared at conventions.",
+      "level": 8
+    },
+    {
+      "id": "pol_47",
+      "question": "Term limits can stop leaders from holding office for life.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Limits cap the number of terms.",
+      "hint": "After two or three terms, they step down.",
+      "level": 8
+    },
+    {
+      "id": "pol_48",
+      "question": "A coup is always a peaceful, legal change of power.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Coups often use force outside normal rules.",
+      "hint": "Often done by armed groups.",
+      "level": 8
+    },
+
+    {
+      "id": "pol_49",
+      "question": "What do we call the right to be treated equally by laws?",
+      "type": "multiple",
+      "options": ["Immunity", "Due process", "Civil rights", "Pardon"],
+      "answer": "Civil rights",
+      "explanation": "Civil rights protect equal legal treatment.",
+      "hint": "Linked to equality.",
+      "level": 9
+    },
+    {
+      "id": "pol_50",
+      "question": "What do we call protection against unfair jailing without a trial?",
+      "type": "multiple",
+      "options": ["Impeachment", "Habeas", "Censure", "Quota"],
+      "answer": "Habeas",
+      "explanation": "Habeas corpus guards against unlawful detention.",
+      "hint": "Latin phrase about the body.",
+      "level": 9
+    },
+    {
+      "id": "pol_51",
+      "question": "Formal charge against a high official?",
+      "type": "text",
+      "answer": "Impeach",
+      "explanation": "To impeach is to bring charges for serious misconduct.",
+      "hint": "Leads to a trial in some systems.",
+      "level": 9
+    },
+    {
+      "id": "pol_52",
+      "question": "Rule made by a local city body?",
+      "type": "text",
+      "answer": "Bylaw",
+      "explanation": "Bylaws govern cities, clubs, or groups.",
+      "hint": "Shorter than a full statute.",
+      "level": 9
+    },
+    {
+      "id": "pol_53",
+      "question": "An independent court can review actions of the government.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Judicial review checks other branches.",
+      "hint": "Courts may strike down laws.",
+      "level": 9
+    },
+    {
+      "id": "pol_54",
+      "question": "A veto always means automatic approval of a bill.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "A veto rejects or blocks a bill.",
+      "hint": "Opposite of signing.",
+      "level": 9
+    },
+
+    {
+      "id": "pol_55",
+      "question": "What do we call the people and offices that carry out laws?",
+      "type": "multiple",
+      "options": ["Judiciary", "Bureaucracy", "Caucus", "Electorate"],
+      "answer": "Bureaucracy",
+      "explanation": "The bureaucracy is the civil service that implements policy.",
+      "hint": "Often seen as slow and formal.",
+      "level": 10
+    },
+    {
+      "id": "pol_56",
+      "question": "What is money collected by governments from incomes or sales called?",
+      "type": "multiple",
+      "options": ["Tariffs", "Taxes", "Bonds", "Quotas"],
+      "answer": "Taxes",
+      "explanation": "Taxes fund public services and programs.",
+      "hint": "Collected by revenue offices.",
+      "level": 10
+    },
+    {
+      "id": "pol_57",
+      "question": "Total plan for a government's spending?",
+      "type": "text",
+      "answer": "Budget",
+      "explanation": "A budget sets income and spending levels.",
+      "hint": "Often debated each year.",
+      "level": 10
+    },
+    {
+      "id": "pol_58",
+      "question": "Trade tax on goods that cross a border?",
+      "type": "text",
+      "answer": "Tariff",
+      "explanation": "Tariffs add charges to imports or exports.",
+      "hint": "Tool in trade policy.",
+      "level": 10
+    },
+    {
+      "id": "pol_59",
+      "question": "Civil service jobs are often meant to be non‑partisan.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "They are expected to serve under any government fairly.",
+      "hint": "Neutral officials.",
+      "level": 10
+    },
+    {
+      "id": "pol_60",
+      "question": "A police state always limits surveillance and respects full privacy.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Police states often watch citizens heavily.",
+      "hint": "The term implies strong control.",
+      "level": 10
+    },
+
+    {
+      "id": "pol_61",
+      "question": "What is dealing with other states called?",
+      "type": "multiple",
+      "options": ["Diplomacy", "Judging", "Taxation", "Policing"],
+      "answer": "Diplomacy",
+      "explanation": "Diplomacy manages relations among states.",
+      "hint": "Done by ambassadors.",
+      "level": 11
+    },
+    {
+      "id": "pol_62",
+      "question": "What do we call a group of states that share common rules, like a union?",
+      "type": "multiple",
+      "options": ["Bloc", "Embassy", "Census", "Mandate"],
+      "answer": "Bloc",
+      "explanation": "A bloc is a group that votes or acts together.",
+      "hint": "Used in regional alliances.",
+      "level": 11
+    },
+    {
+      "id": "pol_63",
+      "question": "Formal meeting of heads of government?",
+      "type": "text",
+      "answer": "Summit",
+      "explanation": "Leaders meet at international summits.",
+      "hint": "Word also used for mountain tops.",
+      "level": 11
+    },
+    {
+      "id": "pol_64",
+      "question": "Law that sets rules for crossing borders?",
+      "type": "text",
+      "answer": "Customs",
+      "explanation": "Customs law governs goods entering or leaving.",
+      "hint": "Checked at airports.",
+      "level": 11
+    },
+    {
+      "id": "pol_65",
+      "question": "International law governs how states behave with one another.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "It sets shared expectations and rules.",
+      "hint": "Covers treaties and conflict rules.",
+      "level": 11
+    },
+    {
+      "id": "pol_66",
+      "question": "Sovereignty means a state has no control over its own territory.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Sovereignty is full authority over territory.",
+      "hint": "Key idea of being a state.",
+      "level": 11
+    },
+
+    {
+      "id": "pol_67",
+      "question": "What do we call the basic principle that people are the ultimate source of power?",
+      "type": "multiple",
+      "options": ["Popular rule", "Divine right", "Military rule", "Bureaucracy"],
+      "answer": "Popular rule",
+      "explanation": "Popular sovereignty holds that authority comes from the people.",
+      "hint": "Opposite of rule by one person.",
+      "level": 12
+    },
+    {
+      "id": "pol_68",
+      "question": "What is a system where religious leaders hold political power called?",
+      "type": "multiple",
+      "options": ["Republic", "Theocracy", "Monarchy", "Federation"],
+      "answer": "Theocracy",
+      "explanation": "In theocracies, religious authority guides the state.",
+      "hint": "Name contains 'Theo'.",
+      "level": 12
+    },
+    {
+      "id": "pol_69",
+      "question": "Basic unit for signing a treaty?",
+      "type": "text",
+      "answer": "State",
+      "explanation": "Sovereign states are parties to most treaties.",
+      "hint": "Not cities or regions.",
+      "level": 12
+    },
+    {
+      "id": "pol_70",
+      "question": "Minimum number of members needed to hold a vote?",
+      "type": "text",
+      "answer": "Quorum",
+      "explanation": "A quorum ensures enough members are present.",
+      "hint": "Heard in meeting rules.",
+      "level": 12
+    },
+    {
+      "id": "pol_71",
+      "question": "Transparency in government helps citizens see how decisions are made.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Open records and media access increase trust.",
+      "hint": "Opposite of secrecy.",
+      "level": 12
+    },
+    {
+      "id": "pol_72",
+      "question": "Propaganda always presents neutral, balanced information.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Propaganda is designed to shape opinion.",
+      "hint": "Often one‑sided.",
+      "level": 12
+    },
+
+    {
+      "id": "pol_73",
+      "question": "What do we call a government where power is held by a small group?",
+      "type": "multiple",
+      "options": ["Oligarchy", "Autarchy", "Anarchy", "Federalism"],
+      "answer": "Oligarchy",
+      "explanation": "Oligarchies concentrate power in a few hands.",
+      "hint": "Name starts with Oligo‑.",
+      "level": 13
+    },
+    {
+      "id": "pol_74",
+      "question": "What is rule by no recognized government called?",
+      "type": "multiple",
+      "options": ["Anarchy", "Republic", "Empire", "Monarchy"],
+      "answer": "Anarchy",
+      "explanation": "Anarchy is absence of a formal government.",
+      "hint": "Often linked with instability.",
+      "level": 13
+    },
+    {
+      "id": "pol_75",
+      "question": "Shared set of ideas that guides a movement?",
+      "type": "text",
+      "answer": "Ideology",
+      "explanation": "Ideologies offer broad political beliefs.",
+      "hint": "Ends with ‑logy.",
+      "level": 13
+    },
+    {
+      "id": "pol_76",
+      "question": "Term meaning the right to govern oneself?",
+      "type": "text",
+      "answer": "Autonomy",
+      "explanation": "Autonomy is self‑rule within limits.",
+      "hint": "Also used for regions.",
+      "level": 13
+    },
+    {
+      "id": "pol_77",
+      "question": "Civil society includes groups outside the state and market.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Unions and clubs are part of civil society.",
+      "hint": "Not formal government.",
+      "level": 13
+    },
+    {
+      "id": "pol_78",
+      "question": "Clientelism always means fully transparent, merit‑based hiring.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Clientelism trades favors for support.",
+      "hint": "Linked with patronage.",
+      "level": 13
+    },
+
+    {
+      "id": "pol_79",
+      "question": "What do we call a system where many groups compete to influence policy?",
+      "type": "multiple",
+      "options": ["Pluralism", "Imperialism", "Mercantilism", "Isolation"],
+      "answer": "Pluralism",
+      "explanation": "Pluralism sees politics as competition among groups.",
+      "hint": "Name comes from 'many'.",
+      "level": 14
+    },
+    {
+      "id": "pol_80",
+      "question": "What is giving up some sovereignty to shared institutions called?",
+      "type": "multiple",
+      "options": ["Integration", "Colonialism", "Centralism", "Anarchy"],
+      "answer": "Integration",
+      "explanation": "Regional integration builds shared bodies for members.",
+      "hint": "Used for unions of states.",
+      "level": 14
+    },
+    {
+      "id": "pol_81",
+      "question": "Long‑term plan for a state's goals abroad?",
+      "type": "text",
+      "answer": "Strategy",
+      "explanation": "Foreign policy uses broad strategies.",
+      "hint": "Also used in games.",
+      "level": 14
+    },
+    {
+      "id": "pol_82",
+      "question": "Non‑binding statement of shared aims?",
+      "type": "text",
+      "answer": "Declaration",
+      "explanation": "Declarations set out principles without full treaty force.",
+      "hint": "Often signed at summits.",
+      "level": 14
+    },
+    {
+      "id": "pol_83",
+      "question": "Soft power relies on attraction and example more than force.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Culture and ideas can influence others.",
+      "hint": "Contrast with hard power.",
+      "level": 14
+    },
+    {
+      "id": "pol_84",
+      "question": "Isolationism means deep, constant engagement in foreign alliances.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Isolationism avoids many external ties.",
+      "hint": "Stays apart.",
+      "level": 14
+    },
+
+    {
+      "id": "pol_85",
+      "question": "What is the practice of rewarding supporters with public jobs called?",
+      "type": "multiple",
+      "options": ["Merit", "Spoils", "Neutral", "Quota"],
+      "answer": "Spoils",
+      "explanation": "The spoils system links jobs to political loyalty.",
+      "hint": "Old phrase: spoils of office.",
+      "level": 15
+    },
+    {
+      "id": "pol_86",
+      "question": "What is drawing voting lines to favor one party called?",
+      "type": "multiple",
+      "options": ["Federalism", "Gerrymander", "Referendum", "Mandate"],
+      "answer": "Gerrymander",
+      "explanation": "Gerrymandering shapes districts to help one side.",
+      "hint": "Named after an early governor.",
+      "level": 15
+    },
+    {
+      "id": "pol_87",
+      "question": "Term for a leader's claim of public support?",
+      "type": "text",
+      "answer": "Mandate",
+      "explanation": "A strong win can be called a mandate.",
+      "hint": "Also means an order.",
+      "level": 15
+    },
+    {
+      "id": "pol_88",
+      "question": "Term for dividing seats in a chamber?",
+      "type": "text",
+      "answer": "Apportion",
+      "explanation": "Apportionment allocates seats by population or rules.",
+      "hint": "Root word is portion.",
+      "level": 15
+    },
+    {
+      "id": "pol_89",
+      "question": "Corruption can weaken trust in public institutions.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Abuse of office reduces legitimacy.",
+      "hint": "Linked to scandals.",
+      "level": 15
+    },
+    {
+      "id": "pol_90",
+      "question": "Patronage always ignores personal ties and favors only open exams.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Patronage often uses connections over tests.",
+      "hint": "Opposite of pure merit.",
+      "level": 15
+    },
+
+    {
+      "id": "pol_91",
+      "question": "What do we call rules that set how votes become seats?",
+      "type": "multiple",
+      "options": ["Electoral law", "Tax code", "Civil code", "Penal code"],
+      "answer": "Electoral law",
+      "explanation": "Electoral systems translate votes into representation.",
+      "hint": "Key for how parliaments look.",
+      "level": 16
+    },
+    {
+      "id": "pol_92",
+      "question": "What is a system where seats are based on party vote share called?",
+      "type": "multiple",
+      "options": ["Majority", "Proportional", "Runoff", "Primary"],
+      "answer": "Proportional",
+      "explanation": "Proportional systems aim to match seats with votes.",
+      "hint": "Often shorted to PR.",
+      "level": 16
+    },
+    {
+      "id": "pol_93",
+      "question": "Term for the minimum votes a party needs to enter a chamber?",
+      "type": "text",
+      "answer": "Threshold",
+      "explanation": "Thresholds keep very small parties out.",
+      "hint": "Crossing this line matters.",
+      "level": 16
+    },
+    {
+      "id": "pol_94",
+      "question": "Term for a process of two rounds of voting?",
+      "type": "text",
+      "answer": "Runoff",
+      "explanation": "Runoff systems use a second vote if needed.",
+      "hint": "Used when no one wins outright.",
+      "level": 16
+    },
+    {
+      "id": "pol_95",
+      "question": "Compulsory voting laws can increase turnout in elections.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Requiring voting often raises participation.",
+      "hint": "Used in some democracies.",
+      "level": 16
+    },
+    {
+      "id": "pol_96",
+      "question": "Single‑member districts always give every small party a seat.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "They can favor larger parties.",
+      "hint": "Winner‑takes‑all effects.",
+      "level": 16
+    },
+
+    {
+      "id": "pol_97",
+      "question": "What term means a court can strike down unconstitutional laws?",
+      "type": "multiple",
+      "options": ["Judicial review", "Civil appeal", "Tax review", "Custody"],
+      "answer": "Judicial review",
+      "explanation": "Judicial review checks laws against the constitution.",
+      "hint": "Key high‑court power.",
+      "level": 17
+    },
+    {
+      "id": "pol_98",
+      "question": "What term means citizens can directly propose or repeal laws?",
+      "type": "multiple",
+      "options": ["Initiative", "Mandate", "Coalition", "Census"],
+      "answer": "Initiative",
+      "explanation": "Citizen initiatives place measures on ballots.",
+      "hint": "Often paired with referendums.",
+      "level": 17
+    },
+    {
+      "id": "pol_99",
+      "question": "Agreement to share power after a conflict?",
+      "type": "text",
+      "answer": "Pact",
+      "explanation": "Elites may sign pacts to manage transitions.",
+      "hint": "Short word for deal.",
+      "level": 17
+    },
+    {
+      "id": "pol_100",
+      "question": "Term for the basic acceptance that a government has the right to rule?",
+      "type": "text",
+      "answer": "Legitimacy",
+      "explanation": "Legitimacy underpins stable authority.",
+      "hint": "Comes from 'legal'.",
+      "level": 17
+    },
+    {
+      "id": "pol_101",
+      "question": "Independent media can help watch those in power.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Free reporting can expose wrongdoing.",
+      "hint": "Called a watchdog role.",
+      "level": 17
+    },
+    {
+      "id": "pol_102",
+      "question": "Rule of law means leaders may act only by personal will, not by rules.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Rule of law binds everyone to known rules.",
+      "hint": "Opposite of arbitrary power.",
+      "level": 17
+    }
+  ],
+  "tech": [
+    {
+      "id": "tech_1",
+      "question": "Which device is used to make voice calls over a network?",
+      "type": "multiple",
+      "options": ["Printer", "Phone", "Router", "Scanner"],
+      "answer": "Phone",
+      "explanation": "Phones are designed for voice and data communication.",
+      "hint": "You carry it in your pocket.",
+      "level": 1
+    },
+    {
+      "id": "tech_2",
+      "question": "Which machine is mainly used for typing and running programs?",
+      "type": "multiple",
+      "options": ["Projector", "Computer", "Camera", "Microwave"],
+      "answer": "Computer",
+      "explanation": "A computer processes data and runs software.",
+      "hint": "Desktop or laptop.",
+      "level": 1
+    },
+    {
+      "id": "tech_3",
+      "question": "Portable computer you can fold?",
+      "type": "text",
+      "answer": "Laptop",
+      "explanation": "A laptop is a small, portable computer.",
+      "hint": "Often used on your lap.",
+      "level": 1
+    },
+    {
+      "id": "tech_4",
+      "question": "Short text message sent from a phone?",
+      "type": "text",
+      "answer": "SMS",
+      "explanation": "SMS stands for Short Message Service.",
+      "hint": "Three‑letter name.",
+      "level": 1
+    },
+    {
+      "id": "tech_5",
+      "question": "Wi‑Fi lets devices connect without cables.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Wi‑Fi is a wireless networking standard.",
+      "hint": "Used by routers.",
+      "level": 1
+    },
+    {
+      "id": "tech_6",
+      "question": "A monitor is used to input data into a computer.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "A monitor mainly shows output, it is not an input device.",
+      "hint": "Keyboard is for input.",
+      "level": 1
+    },
+
+    {
+      "id": "tech_7",
+      "question": "Which key combination is often used to copy text?",
+      "type": "multiple",
+      "options": ["Ctrl+X", "Ctrl+C", "Ctrl+V", "Ctrl+Z"],
+      "answer": "Ctrl+C",
+      "explanation": "Ctrl+C is the common shortcut for copy.",
+      "hint": "Copy starts with C.",
+      "level": 2
+    },
+    {
+      "id": "tech_8",
+      "question": "Which device shows visual output from a computer?",
+      "type": "multiple",
+      "options": ["Keyboard", "Mouse", "Monitor", "Headset"],
+      "answer": "Monitor",
+      "explanation": "Monitors display images and text from the computer.",
+      "hint": "Looks like a screen.",
+      "level": 2
+    },
+    {
+      "id": "tech_9",
+      "question": "Main circuit board in a computer?",
+      "type": "text",
+      "answer": "Motherboard",
+      "explanation": "The motherboard holds CPU, memory and connectors.",
+      "hint": "Also called mainboard.",
+      "level": 2
+    },
+    {
+      "id": "tech_10",
+      "question": "Brain of the computer?",
+      "type": "text",
+      "answer": "CPU",
+      "explanation": "The CPU performs calculations and logic.",
+      "hint": "Stands for central unit.",
+      "level": 2
+    },
+    {
+      "id": "tech_11",
+      "question": "A mouse is an input device.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "A mouse moves a pointer and selects items.",
+      "hint": "Used with a cursor.",
+      "level": 2
+    },
+    {
+      "id": "tech_12",
+      "question": "A printer displays images on a screen only.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Printers put text and images on paper.",
+      "hint": "Screen is not its main job.",
+      "level": 2
+    },
+
+    {
+      "id": "tech_13",
+      "question": "Which storage is usually fastest inside a computer?",
+      "type": "multiple",
+      "options": ["DVD", "SSD", "Tape", "Floppy"],
+      "answer": "SSD",
+      "explanation": "Solid‑state drives are much faster than disks.",
+      "hint": "Three letters, ends with D.",
+      "level": 3
+    },
+    {
+      "id": "tech_14",
+      "question": "Which port is common for plugging in USB drives?",
+      "type": "multiple",
+      "options": ["HDMI", "USB", "VGA", "LAN"],
+      "answer": "USB",
+      "explanation": "Universal Serial Bus ports connect many devices.",
+      "hint": "Same name as the drive.",
+      "level": 3
+    },
+    {
+      "id": "tech_15",
+      "question": "Temporary working memory?",
+      "type": "text",
+      "answer": "RAM",
+      "explanation": "Random Access Memory stores data while programs run.",
+      "hint": "Three‑letter abbreviation.",
+      "level": 3
+    },
+    {
+      "id": "tech_16",
+      "question": "Permanent storage drive in older PCs?",
+      "type": "text",
+      "answer": "HDD",
+      "explanation": "Hard disk drives used spinning platters.",
+      "hint": "Three letters meaning hard disk.",
+      "level": 3
+    },
+    {
+      "id": "tech_17",
+      "question": "An operating system manages hardware and software resources.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "The OS controls memory, devices and processes.",
+      "hint": "Examples are Windows and Linux.",
+      "level": 3
+    },
+    {
+      "id": "tech_18",
+      "question": "RAM keeps its data when the power is off.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "RAM is volatile and loses contents without power.",
+      "hint": "Only disks are non‑volatile.",
+      "level": 3
+    },
+
+    {
+      "id": "tech_19",
+      "question": "Which symbol often separates parts of a web address?",
+      "type": "multiple",
+      "options": ["@", "#", "/", "?"],
+      "answer": "/",
+      "explanation": "Slashes divide paths in URLs.",
+      "hint": "Seen after the domain.",
+      "level": 4
+    },
+    {
+      "id": "tech_20",
+      "question": "Which protocol is used to view websites?",
+      "type": "multiple",
+      "options": ["FTP", "HTTP", "SMTP", "SSH"],
+      "answer": "HTTP",
+      "explanation": "HTTP transfers web pages between server and browser.",
+      "hint": "Four letters at the start of many URLs.",
+      "level": 4
+    },
+    {
+      "id": "tech_21",
+      "question": "Address of a page on the web?",
+      "type": "text",
+      "answer": "URL",
+      "explanation": "A URL uniquely identifies a resource online.",
+      "hint": "Three‑letter term.",
+      "level": 4
+    },
+    {
+      "id": "tech_22",
+      "question": "Program used for browsing the web?",
+      "type": "text",
+      "answer": "Browser",
+      "explanation": "Browsers like Chrome and Edge open web pages.",
+      "hint": "Name suggests surfing.",
+      "level": 4
+    },
+    {
+      "id": "tech_23",
+      "question": "The internet connects many smaller networks together worldwide.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "It is a network of networks.",
+      "hint": "Global web of links.",
+      "level": 4
+    },
+    {
+      "id": "tech_24",
+      "question": "Airplane mode turns on all wireless radios on a phone.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Airplane mode typically turns them off.",
+      "hint": "Used during flights.",
+      "level": 4
+    },
+
+    {
+      "id": "tech_25",
+      "question": "Which company created the Android operating system?",
+      "type": "multiple",
+      "options": ["Apple", "Google", "IBM", "Intel"],
+      "answer": "Google",
+      "explanation": "Google develops Android for many devices.",
+      "hint": "Also runs a big search engine.",
+      "level": 5
+    },
+    {
+      "id": "tech_26",
+      "question": "Which company makes the iPhone?",
+      "type": "multiple",
+      "options": ["Samsung", "Apple", "Nokia", "Sony"],
+      "answer": "Apple",
+      "explanation": "Apple designs the iPhone smartphone line.",
+      "hint": "Same firm as the Mac.",
+      "level": 5
+    },
+    {
+      "id": "tech_27",
+      "question": "Small image that represents an app?",
+      "type": "text",
+      "answer": "Icon",
+      "explanation": "App icons are small clickable pictures.",
+      "hint": "You tap it on the home screen.",
+      "level": 5
+    },
+    {
+      "id": "tech_28",
+      "question": "Short word for application?",
+      "type": "text",
+      "answer": "App",
+      "explanation": "Apps are software programs, often on phones.",
+      "hint": "Three‑letter slang.",
+      "level": 5
+    },
+    {
+      "id": "tech_29",
+      "question": "Bluetooth can connect devices over short distances.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Bluetooth is a short‑range wireless standard.",
+      "hint": "Used for earphones.",
+      "level": 5
+    },
+    {
+      "id": "tech_30",
+      "question": "Smartphones cannot access the internet.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Internet access is a key phone feature.",
+      "hint": "Used for browsing and apps.",
+      "level": 5
+    },
+
+    {
+      "id": "tech_31",
+      "question": "Which device forwards data between computer networks?",
+      "type": "multiple",
+      "options": ["Switch", "Router", "Modem", "Hub"],
+      "answer": "Router",
+      "explanation": "Routers send traffic between networks.",
+      "hint": "Your home box from the ISP.",
+      "level": 6
+    },
+    {
+      "id": "tech_32",
+      "question": "Which device converts signals from your line to digital data?",
+      "type": "multiple",
+      "options": ["Switch", "Modem", "Scanner", "Speaker"],
+      "answer": "Modem",
+      "explanation": "Modems modulate and demodulate data for lines.",
+      "hint": "Often built into routers now.",
+      "level": 6
+    },
+    {
+      "id": "tech_33",
+      "question": "Local network in a home or office?",
+      "type": "text",
+      "answer": "LAN",
+      "explanation": "A Local Area Network links nearby devices.",
+      "hint": "Three‑letter acronym.",
+      "level": 6
+    },
+    {
+      "id": "tech_34",
+      "question": "Unique number for a device on a network?",
+      "type": "text",
+      "answer": "IP",
+      "explanation": "An IP address identifies a network host.",
+      "hint": "Two‑letter term.",
+      "level": 6
+    },
+    {
+      "id": "tech_35",
+      "question": "Firewalls help protect networks from unwanted traffic.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "They filter connections by rules.",
+      "hint": "Hardware or software barrier.",
+      "level": 6
+    },
+    {
+      "id": "tech_36",
+      "question": "Public Wi‑Fi is always fully secure and private.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Open networks can be easier to spy on.",
+      "hint": "Be careful at cafes.",
+      "level": 6
+    },
+
+    {
+      "id": "tech_37",
+      "question": "Which company created the Windows operating system?",
+      "type": "multiple",
+      "options": ["Apple", "Microsoft", "Adobe", "Intel"],
+      "answer": "Microsoft",
+      "explanation": "Microsoft develops Windows OS.",
+      "hint": "Also makes Office.",
+      "level": 7
+    },
+    {
+      "id": "tech_38",
+      "question": "Which company created macOS?",
+      "type": "multiple",
+      "options": ["Google", "Apple", "Dell", "HP"],
+      "answer": "Apple",
+      "explanation": "Apple's desktop OS is macOS.",
+      "hint": "Also makes iPhones.",
+      "level": 7
+    },
+    {
+      "id": "tech_39",
+      "question": "Free and open‑source OS kernel?",
+      "type": "text",
+      "answer": "Linux",
+      "explanation": "Linux powers many servers and devices.",
+      "hint": "Often paired with distros.",
+      "level": 7
+    },
+    {
+      "id": "tech_40",
+      "question": "Touch‑driven mobile OS from Apple?",
+      "type": "text",
+      "answer": "iOS",
+      "explanation": "iOS runs on iPhones and some iPads.",
+      "hint": "Three‑letter name.",
+      "level": 7
+    },
+    {
+      "id": "tech_41",
+      "question": "Operating systems manage files, memory and running apps.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "They provide core services for programs.",
+      "hint": "They boot when you start your PC.",
+      "level": 7
+    },
+    {
+      "id": "tech_42",
+      "question": "Firmware can be updated but is just another word for hardware.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Firmware is software stored on hardware chips.",
+      "hint": "It is code, not metal.",
+      "level": 7
+    },
+
+    {
+      "id": "tech_43",
+      "question": "Which language is often used for web page structure?",
+      "type": "multiple",
+      "options": ["HTML", "SQL", "Python", "C"],
+      "answer": "HTML",
+      "explanation": "HTML defines headings, text, links and more.",
+      "hint": "HyperText markup.",
+      "level": 8
+    },
+    {
+      "id": "tech_44",
+      "question": "Which language mainly styles the look of web pages?",
+      "type": "multiple",
+      "options": ["C++", "CSS", "Java", "Bash"],
+      "answer": "CSS",
+      "explanation": "Cascading Style Sheets control layout and colors.",
+      "hint": "Three letters.",
+      "level": 8
+    },
+    {
+      "id": "tech_45",
+      "question": "Language that runs in most browsers?",
+      "type": "text",
+      "answer": "JavaScript",
+      "explanation": "JavaScript adds interactivity to web pages.",
+      "hint": "Often shortened to JS.",
+      "level": 8
+    },
+    {
+      "id": "tech_46",
+      "question": "Language used for querying many relational databases?",
+      "type": "text",
+      "answer": "SQL",
+      "explanation": "SQL stands for Structured Query Language.",
+      "hint": "Three‑letter database term.",
+      "level": 8
+    },
+    {
+      "id": "tech_47",
+      "question": "Front‑end web code usually runs in the browser.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Client‑side code lives in the user's browser.",
+      "hint": "Opposite of server‑side.",
+      "level": 8
+    },
+    {
+      "id": "tech_48",
+      "question": "Back‑end code always runs on the user's local device only.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Back‑end code typically runs on remote servers.",
+      "hint": "Lives in the cloud or datacenter.",
+      "level": 8
+    },
+
+    {
+      "id": "tech_49",
+      "question": "Which company created the Python programming language?",
+      "type": "multiple",
+      "options": ["Google", "Microsoft", "None", "IBM"],
+      "answer": "None",
+      "explanation": "Python was first created by Guido van Rossum as a project, not by a big company.",
+      "hint": "Individual developer, not a firm.",
+      "level": 9
+    },
+    {
+      "id": "tech_50",
+      "question": "Which term means errors found while a program runs?",
+      "type": "multiple",
+      "options": ["Syntax", "Runtime", "Compile", "Static"],
+      "answer": "Runtime",
+      "explanation": "Runtime errors appear when code is executed.",
+      "hint": "Happens while running.",
+      "level": 9
+    },
+    {
+      "id": "tech_51",
+      "question": "Step‑by‑step instructions for a computer?",
+      "type": "text",
+      "answer": "Program",
+      "explanation": "A program is a list of instructions.",
+      "hint": "Also called software.",
+      "level": 9
+    },
+    {
+      "id": "tech_52",
+      "question": "Process of finding and fixing bugs?",
+      "type": "text",
+      "answer": "Debugging",
+      "explanation": "Debugging improves program behavior.",
+      "hint": "Name comes from removing errors.",
+      "level": 9
+    },
+    {
+      "id": "tech_53",
+      "question": "Version control helps track changes to code over time.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Tools like Git record history.",
+      "hint": "Used heavily by dev teams.",
+      "level": 9
+    },
+    {
+      "id": "tech_54",
+      "question": "Compiled languages never produce machine code.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Compilers turn source into binaries.",
+      "hint": "Think of C and C++.",
+      "level": 9
+    },
+
+    {
+      "id": "tech_55",
+      "question": "Which company created the Git version control system?",
+      "type": "multiple",
+      "options": ["GitHub", "None", "Microsoft", "Apple"],
+      "answer": "None",
+      "explanation": "Git was created by Linus Torvalds, not a company.",
+      "hint": "Same creator as Linux.",
+      "level": 10
+    },
+    {
+      "id": "tech_56",
+      "question": "Which platform hosts Git repositories online?",
+      "type": "multiple",
+      "options": ["GitHub", "YouTube", "Spotify", "Netflix"],
+      "answer": "GitHub",
+      "explanation": "GitHub is a popular code hosting site.",
+      "hint": "Owned by Microsoft.",
+      "level": 10
+    },
+    {
+      "id": "tech_57",
+      "question": "Copy of a repository downloaded locally?",
+      "type": "text",
+      "answer": "Clone",
+      "explanation": "To clone is to copy a repo.",
+      "hint": "Git term also used in biology.",
+      "level": 10
+    },
+    {
+      "id": "tech_58",
+      "question": "Small change description saved with code?",
+      "type": "text",
+      "answer": "Commit",
+      "explanation": "Commits capture snapshots of files.",
+      "hint": "You write a message for it.",
+      "level": 10
+    },
+    {
+      "id": "tech_59",
+      "question": "Branches let developers work on features without changing main code.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "They create separate lines of development.",
+      "hint": "Git encourages this.",
+      "level": 10
+    },
+    {
+      "id": "tech_60",
+      "question": "Merging always destroys all history of past changes.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Merge keeps commit history while combining code.",
+      "hint": "You can view old logs.",
+      "level": 10
+    },
+
+    {
+      "id": "tech_61",
+      "question": "Which unit measures CPU clock speed?",
+      "type": "multiple",
+      "options": ["Bytes", "Hertz", "Lumens", "Watts"],
+      "answer": "Hertz",
+      "explanation": "CPU speed is in GHz (billions of cycles per second).",
+      "hint": "Named after a physicist.",
+      "level": 11
+    },
+    {
+      "id": "tech_62",
+      "question": "Which unit measures data transfer speed on networks?",
+      "type": "multiple",
+      "options": ["Mbps", "Volt", "Kg", "Litre"],
+      "answer": "Mbps",
+      "explanation": "Megabits per second measure bandwidth.",
+      "hint": "Often shown in speed tests.",
+      "level": 11
+    },
+    {
+      "id": "tech_63",
+      "question": "Smallest unit of digital data?",
+      "type": "text",
+      "answer": "Bit",
+      "explanation": "A bit is a 0 or 1.",
+      "hint": "Short for binary digit.",
+      "level": 11
+    },
+    {
+      "id": "tech_64",
+      "question": "Group of 8 bits?",
+      "type": "text",
+      "answer": "Byte",
+      "explanation": "A byte often stores a single character.",
+      "hint": "We talk about gigabytes.",
+      "level": 11
+    },
+    {
+      "id": "tech_65",
+      "question": "Solid‑state drives have no moving mechanical parts.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "SSDs use flash memory chips.",
+      "hint": "Helps them resist shocks.",
+      "level": 11
+    },
+    {
+      "id": "tech_66",
+      "question": "Mechanical hard disks store data only in RAM.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "HDDs use magnetic platters, not RAM.",
+      "hint": "They persist when power is off.",
+      "level": 11
+    },
+
+    {
+      "id": "tech_67",
+      "question": "Which field focuses on protecting systems from attack?",
+      "type": "multiple",
+      "options": ["Graphics", "Cybersecurity", "Accounting", "Ergonomics"],
+      "answer": "Cybersecurity",
+      "explanation": "Cybersecurity defends networks, devices, and data.",
+      "hint": "Also called information security.",
+      "level": 12
+    },
+    {
+      "id": "tech_68",
+      "question": "Which threat tricks users into revealing secrets by fake messages?",
+      "type": "multiple",
+      "options": ["Phishing", "DDoS", "Ransomware", "Sniffing"],
+      "answer": "Phishing",
+      "explanation": "Phishing uses fake emails or sites to steal data.",
+      "hint": "Sounds like fishing.",
+      "level": 12
+    },
+    {
+      "id": "tech_69",
+      "question": "Secret string used to prove your identity?",
+      "type": "text",
+      "answer": "Password",
+      "explanation": "Passwords should be kept private.",
+      "hint": "You type it when logging in.",
+      "level": 12
+    },
+    {
+      "id": "tech_70",
+      "question": "Extra code that scrambles data to keep it safe?",
+      "type": "text",
+      "answer": "Encrypt",
+      "explanation": "Encryption makes data unreadable without keys.",
+      "hint": "Opposite of decrypt.",
+      "level": 12
+    },
+    {
+      "id": "tech_71",
+      "question": "Two‑factor login uses two different proofs of identity.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "It might combine a password and a code.",
+      "hint": "Something you know and something you have.",
+      "level": 12
+    },
+    {
+      "id": "tech_72",
+      "question": "Using the same simple password everywhere improves security.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Unique strong passwords reduce risk.",
+      "hint": "Password reuse is risky.",
+      "level": 12
+    },
+
+    {
+      "id": "tech_73",
+      "question": "Which term means running many virtual machines on one host?",
+      "type": "multiple",
+      "options": ["Sharding", "Virtualization", "Hashing", "Caching"],
+      "answer": "Virtualization",
+      "explanation": "Virtualization splits hardware into multiple logical machines.",
+      "hint": "Used in data centers.",
+      "level": 13
+    },
+    {
+      "id": "tech_74",
+      "question": "Which term means renting computing resources over the internet?",
+      "type": "multiple",
+      "options": ["Cloud", "Cache", "Queue", "Stack"],
+      "answer": "Cloud",
+      "explanation": "Cloud services provide remote compute and storage.",
+      "hint": "You might store photos there.",
+      "level": 13
+    },
+    {
+      "id": "tech_75",
+      "question": "Fast memory used to store recently used data?",
+      "type": "text",
+      "answer": "Cache",
+      "explanation": "Caches speed up access by keeping hot data.",
+      "hint": "Web browsers clear this.",
+      "level": 13
+    },
+    {
+      "id": "tech_76",
+      "question": "Many linked computers working on one task?",
+      "type": "text",
+      "answer": "Cluster",
+      "explanation": "Clusters share workload across nodes.",
+      "hint": "Also a word for a group.",
+      "level": 13
+    },
+    {
+      "id": "tech_77",
+      "question": "Horizontal scaling adds more machines instead of a bigger one.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "It grows capacity sideways.",
+      "hint": "Add more servers, not just RAM.",
+      "level": 13
+    },
+    {
+      "id": "tech_78",
+      "question": "A single server can never be a bottleneck in a system.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "One slow part can limit all performance.",
+      "hint": "Think of traffic at a narrow bridge.",
+      "level": 13
+    },
+
+    {
+      "id": "tech_79",
+      "question": "Which term means automatically delivering and deploying app updates?",
+      "type": "multiple",
+      "options": ["CI", "CD", "QA", "UX"],
+      "answer": "CD",
+      "explanation": "Continuous delivery / deployment ships changes often.",
+      "hint": "Comes after CI.",
+      "level": 14
+    },
+    {
+      "id": "tech_80",
+      "question": "Which practice means small, frequent code integration?",
+      "type": "multiple",
+      "options": ["CI", "QA", "UX", "CD"],
+      "answer": "CI",
+      "explanation": "Continuous integration merges work regularly.",
+      "hint": "Often paired with tests.",
+      "level": 14
+    },
+    {
+      "id": "tech_81",
+      "question": "Automation script that builds and tests code?",
+      "type": "text",
+      "answer": "Pipeline",
+      "explanation": "Pipelines chain build and test steps.",
+      "hint": "Visualized as stages.",
+      "level": 14
+    },
+    {
+      "id": "tech_82",
+      "question": "Small change sent to fix a production bug?",
+      "type": "text",
+      "answer": "Hotfix",
+      "explanation": "Hotfixes patch urgent issues.",
+      "hint": "Deployed quickly.",
+      "level": 14
+    },
+    {
+      "id": "tech_83",
+      "question": "Automated tests can catch regressions before users see them.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "They run new code against old behavior.",
+      "hint": "Part of CI pipelines.",
+      "level": 14
+    },
+    {
+      "id": "tech_84",
+      "question": "Manual deployment is always safer than any automation.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Automation can reduce human mistakes when done well.",
+      "hint": "Scripts can be repeatable.",
+      "level": 14
+    },
+
+    {
+      "id": "tech_85",
+      "question": "Which kind of learning lets models improve from labeled examples?",
+      "type": "multiple",
+      "options": ["Unsupervised", "Reinforcement", "Supervised", "Random"],
+      "answer": "Supervised",
+      "explanation": "Supervised learning uses input‑output pairs.",
+      "hint": "Teacher gives right answers.",
+      "level": 15
+    },
+    {
+      "id": "tech_86",
+      "question": "Which kind of learning finds patterns in data without labels?",
+      "type": "multiple",
+      "options": ["Reinforcement", "Supervised", "Unsupervised", "Offline"],
+      "answer": "Unsupervised",
+      "explanation": "Unsupervised methods group or compress data.",
+      "hint": "No direct teacher.",
+      "level": 15
+    },
+    {
+      "id": "tech_87",
+      "question": "Model that mimics layers of neurons?",
+      "type": "text",
+      "answer": "Network",
+      "explanation": "Neural networks stack layers of units.",
+      "hint": "Second word of neural ___.",
+      "level": 15
+    },
+    {
+      "id": "tech_88",
+      "question": "Data used just to test final model performance?",
+      "type": "text",
+      "answer": "Test",
+      "explanation": "A hold‑out test set measures generalization.",
+      "hint": "Comes after training.",
+      "level": 15
+    },
+    {
+      "id": "tech_89",
+      "question": "Overfitting means a model memorizes training data too closely.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "It then does worse on new examples.",
+      "hint": "Too perfect on training.",
+      "level": 15
+    },
+    {
+      "id": "tech_90",
+      "question": "Bias in datasets can affect model behavior.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Models learn from the data they see.",
+      "hint": "Garbage in, garbage out.",
+      "level": 15
+    },
+
+    {
+      "id": "tech_91",
+      "question": "Which term means running code close to where data is produced, like on devices?",
+      "type": "multiple",
+      "options": ["Edge", "Mainframe", "Central", "Batch"],
+      "answer": "Edge",
+      "explanation": "Edge computing processes data near the source.",
+      "hint": "Opposite of only in the cloud.",
+      "level": 16
+    },
+    {
+      "id": "tech_92",
+      "question": "Which term describes sending messages between many small services?",
+      "type": "multiple",
+      "options": ["Monolith", "Microservices", "Pipeline", "Firmware"],
+      "answer": "Microservices",
+      "explanation": "Microservice designs split apps into many small networked parts.",
+      "hint": "Opposite of a single big app.",
+      "level": 16
+    },
+    {
+      "id": "tech_93",
+      "question": "Copy of data kept in a second place?",
+      "type": "text",
+      "answer": "Backup",
+      "explanation": "Backups protect against loss.",
+      "hint": "You should do this often.",
+      "level": 16
+    },
+    {
+      "id": "tech_94",
+      "question": "Plan for how systems keep running after failures?",
+      "type": "text",
+      "answer": "Resilient",
+      "explanation": "Resilient designs handle outages gracefully.",
+      "hint": "Also means able to recover.",
+      "level": 16
+    },
+    {
+      "id": "tech_95",
+      "question": "Redundancy can help systems survive hardware failures.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "Extra copies or nodes keep services online.",
+      "hint": "Two power supplies beat one.",
+      "level": 16
+    },
+    {
+      "id": "tech_96",
+      "question": "Single points of failure always improve system reliability.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "They create risk if that part breaks.",
+      "hint": "Avoid any one must‑not‑fail part.",
+      "level": 16
+    },
+
+    {
+      "id": "tech_97",
+      "question": "Which term covers rules and practices for handling data responsibly?",
+      "type": "multiple",
+      "options": ["Governance", "Rendering", "Parsing", "Indexing"],
+      "answer": "Governance",
+      "explanation": "Data governance sets policies on access and quality.",
+      "hint": "Closely related to compliance.",
+      "level": 17
+    },
+    {
+      "id": "tech_98",
+      "question": "Which term means information that can identify a person?",
+      "type": "multiple",
+      "options": ["Cache", "PII", "HTML", "CPU"],
+      "answer": "PII",
+      "explanation": "Personally Identifiable Information includes names and IDs.",
+      "hint": "Three letters often used in privacy rules.",
+      "level": 17
+    },
+    {
+      "id": "tech_99",
+      "question": "Process of removing or masking personal details from data?",
+      "type": "text",
+      "answer": "Anonymize",
+      "explanation": "Anonymization hides who records belong to.",
+      "hint": "Makes data anonymous.",
+      "level": 17
+    },
+    {
+      "id": "tech_100",
+      "question": "Record of actions that shows who did what and when?",
+      "type": "text",
+      "answer": "Auditlog",
+      "explanation": "Audit logs help trace changes.",
+      "hint": "Checked during reviews.",
+      "level": 17
+    },
+    {
+      "id": "tech_101",
+      "question": "Encryption and access control are tools for protecting privacy.",
+      "type": "boolean",
+      "answer": true,
+      "explanation": "They limit who can see data.",
+      "hint": "Locks and keys for bits.",
+      "level": 17
+    },
+    {
+      "id": "tech_102",
+      "question": "Storing more data always guarantees better decisions with no risks.",
+      "type": "boolean",
+      "answer": false,
+      "explanation": "Excess data can create noise and privacy issues.",
+      "hint": "Quality and care matter, not just size.",
+      "level": 17
+    }
+  ]
+}
